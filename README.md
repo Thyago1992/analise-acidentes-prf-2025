@@ -37,6 +37,15 @@ Planejamento das perguntas do painel, dashboard em Power BI sobre os acidentes f
 - 💡 Hipóteses em `Unidade 6/hipoteses_acidentes_fatais_prf2025.pdf`
 - 🖼 Capturas de tela na pasta `Unidade 6/`
 
+### 7️⃣ Unidade 7 - Árvore de decisão e regras
+
+Árvore de decisão para explicar os acidentes fatais, com auditoria das variáveis, avaliação do modelo, regras ordenadas por Lift e comparação com a análise exploratória.
+
+- 🌳 Treino da árvore em `Unidade 7/arvore_decisao.py` e `Unidade 7/relatorio_arvore.pdf`
+- 📏 Avaliação em `Unidade 7/avaliacao_modelo.pdf`
+- 📋 Regras em `Unidade 7/regras_ranqueadas.pdf`
+- 🔎 Comparação em `Unidade 7/eda_vs_regras.pdf`
+
 ## 🗂 Estrutura do repositório
 ```
 analise-acidentes-prf-2025/
@@ -46,6 +55,7 @@ analise-acidentes-prf-2025/
 ├── Unidade 4/        # preparação de dados em Python
 ├── Unidade 5/         # análise de KPIs e apresentação de resultados
 ├── Unidade 6/        # dashboard em Power BI
+├── Unidade 7/        # árvore de decisão e regras
 └── dados_brutos/     # CSV original da PRF (nunca sobrescrever)
 ```
 ## 🚀 Como reproduzir

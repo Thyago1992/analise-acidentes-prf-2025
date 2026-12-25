@@ -1,0 +1,40 @@
+|--- tipo_acidente = COLISÃO FRONTAL <= 0.50
+|   |--- tipo_acidente = ATROPELAMENTO DE PEDESTRE <= 0.50
+|   |   |--- uso_solo = NÃO <= 0.50
+|   |   |   |--- fase_dia = PLENA NOITE <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- fase_dia = PLENA NOITE >  0.50
+|   |   |   |   |--- class: 0
+|   |   |--- uso_solo = NÃO >  0.50
+|   |   |   |--- tipo_pista = SIMPLES <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- tipo_pista = SIMPLES >  0.50
+|   |   |   |   |--- class: 1
+|   |--- tipo_acidente = ATROPELAMENTO DE PEDESTRE >  0.50
+|   |   |--- fase_dia = PLENO DIA <= 0.50
+|   |   |   |--- uso_solo = SIM <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- uso_solo = SIM >  0.50
+|   |   |   |   |--- class: 1
+|   |   |--- fase_dia = PLENO DIA >  0.50
+|   |   |   |--- tipo_pista = DUPLA <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- tipo_pista = DUPLA >  0.50
+|   |   |   |   |--- class: 1
+|--- tipo_acidente = COLISÃO FRONTAL >  0.50
+|   |--- uso_solo = NÃO <= 0.50
+|   |   |--- causa_acidente = TRANSITAR NA CONTRAMÃO <= 0.50
+|   |   |   |--- class: 1
+|   |   |--- causa_acidente = TRANSITAR NA CONTRAMÃO >  0.50
+|   |   |   |--- class: 1
+|   |--- uso_solo = NÃO >  0.50
+|   |   |--- causa_acidente = TRANSITAR NA CONTRAMÃO <= 0.50
+|   |   |   |--- faixa_horaria = 18H-20H <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- faixa_horaria = 18H-20H >  0.50
+|   |   |   |   |--- class: 1
+|   |   |--- causa_acidente = TRANSITAR NA CONTRAMÃO >  0.50
+|   |   |   |--- fase_dia = PLENA NOITE <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- fase_dia = PLENA NOITE >  0.50
+|   |   |   |   |--- class: 1
