@@ -46,6 +46,12 @@ Planejamento das perguntas do painel, dashboard em Power BI sobre os acidentes f
 - 📋 Regras em `Unidade 7/regras_ranqueadas.pdf`
 - 🔎 Comparação em `Unidade 7/eda_vs_regras.pdf`
 
+### 8️⃣ Unidade 8 - Comunicação dos resultados
+
+Regras da árvore de decisão reescritas em linguagem gerencial.
+
+- 📄 Regras em `Unidade 8/atividade3_regras_gerenciais.pdf`
+
 ## 🗂 Estrutura do repositório
 ```
 analise-acidentes-prf-2025/
@@ -56,6 +62,7 @@ analise-acidentes-prf-2025/
 ├── Unidade 5/         # análise de KPIs e apresentação de resultados
 ├── Unidade 6/        # dashboard em Power BI
 ├── Unidade 7/        # árvore de decisão e regras
+├── Unidade 8/        # comunicação dos resultados
 └── dados_brutos/     # CSV original da PRF (nunca sobrescrever)
 ```
 ## 🚀 Como reproduzir
