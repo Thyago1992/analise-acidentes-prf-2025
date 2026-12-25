@@ -1,3 +1,3 @@
 # Unidade 9 - Fechamento do projeto
 
-Pasta reservada para as atividades da Unidade 9.
+- `atividade1_inventario_projeto.pdf`: inventário dos artefatos do projeto, com status e pendências.

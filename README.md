@@ -54,7 +54,9 @@ Mensagens sobre os principais resultados, sumário comentado do relatório e reg
 
 ### 9️⃣ Unidade 9 - Fechamento do projeto
 
-Pasta reservada para as próximas atividades.
+Inventário dos artefatos do projeto, com status e pendências.
+
+- ✅ Inventário em `Unidade 9/atividade1_inventario_projeto.pdf`
 
 ## 🗂 Estrutura do repositório
 ```
