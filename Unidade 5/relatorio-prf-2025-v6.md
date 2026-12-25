@@ -86,15 +86,15 @@ O exame da tabela completa revela unidades federativas cujo comportamento enriqu
 
 O Distrito Federal apresenta comportamento oposto e igualmente instrutivo. Foram registrados 1.011 acidentes para uma população próxima a três milhões de habitantes, com apenas 47 óbitos. A letalidade resultante, de 4,3%, é a menor do Brasil, inferior inclusive à paulista (4,4%), assim como a taxa de 1,6 morte por 100 mil habitantes. O resultado é coerente com as características da unidade: por constituir território intensamente urbanizado, as rodovias federais que o atravessam possuem múltiplas faixas e separação física entre sentidos, configuração que produz colisões cotidianas decorrentes do fluxo intenso, porém torna raras as colisões frontais de alta velocidade.
 
-A comparação entre Acre e Amapá, unidades vizinhas de porte populacional semelhante, permite isolar o efeito da infraestrutura local. O Acre, com 884 mil habitantes, registrou 280 acidentes e 29 mortes, resultando em letalidade de 10,4%. O Amapá, com 806 mil habitantes, registrou 169 acidentes e 14 mortes, com letalidade de 5,3%. Perfis populacionais equivalentes produziram, portanto, riscos de morte que diferem por fator aproximado de dois, o que sugere a relevância de fatores geográficos, de conservação do pavimento e de sinalização.
+A comparação entre Acre e Amapá, estados da região Norte de porte populacional semelhante, é ilustrativa. O Acre, com 884 mil habitantes, registrou 280 acidentes e 29 mortes, resultando em letalidade de 10,4%. O Amapá, com 806 mil habitantes, registrou 169 acidentes e 14 mortes, com letalidade de 5,3%. Perfis populacionais equivalentes produziram, portanto, riscos de morte que diferem por fator aproximado de dois, o que sugere a relevância de fatores geográficos, de conservação do pavimento e de sinalização.
 
 O Amazonas, por fim, ilustra os limites da interpretação isolada de um indicador. O estado apresenta 3,2 acidentes por 100 mil habitantes, a menor taxa nacional. O resultado não decorre de desempenho superior em segurança viária, mas da reduzida malha rodoviária federal de um território cujo transporte é predominantemente fluvial. A evidência dessa interpretação está na letalidade de 13,8%, uma das mais elevadas do país, verificada quando o acidente efetivamente ocorre.
 
 ## 5. A natureza da colisão: o tipo de acidente
 
-A base de dados classifica cada ocorrência segundo a modalidade da colisão, dimensão que se revela mais determinante do que a localização geográfica. Constata-se que o tipo de acidente prediz a ocorrência de mortes com precisão superior à da unidade federativa em que ele se verifica.
+A base de dados classifica cada ocorrência segundo a modalidade da colisão, dimensão que se revela mais determinante do que a localização geográfica. Constata-se que o tipo de acidente diferencia a proporção de mortes mais do que a unidade federativa em que ele se verifica.
 
-A colisão traseira é, isoladamente, a modalidade mais frequente: 14.360 registros, próximos a 20% do total nacional. Sua letalidade, entretanto, é de apenas 4,3%. A colisão frontal, em contrapartida, representa 6,5% das ocorrências, mas responde por 1.863 óbitos, ou 30,8% de todas as mortes do período. Sua letalidade de 29,4% corresponde a aproximadamente quatro vezes a média nacional. Cada colisão frontal fatal vitima, em média, 1,34 pessoa, contra 1,16 da média geral, resultado esperado, dado que essa modalidade atinge simultaneamente os ocupantes de dois veículos.
+A colisão traseira é, isoladamente, a modalidade mais frequente: 14.360 registros, próximos a 20% do total nacional. Sua letalidade, entretanto, é de apenas 4,3%. A colisão frontal, em contrapartida, representa 6,5% das ocorrências, mas responde por 1.863 óbitos, ou 30,8% de todas as mortes do período. Sua letalidade de 29,5% corresponde a aproximadamente quatro vezes a média nacional. Cada colisão frontal fatal vitima, em média, 1,33 pessoa, contra 1,16 da média geral, resultado esperado, dado que essa modalidade atinge simultaneamente os ocupantes de dois veículos.
 
 O atropelamento de pedestre constitui a segunda modalidade crítica, com a maior letalidade registrada: 29,5%. A soma das duas modalidades produz o achado mais expressivo da análise: colisão frontal e atropelamento de pedestre correspondem a apenas 10,7% das ocorrências, mas concentram 46% de todas as mortes em rodovias federais. Praticamente metade das vidas perdidas encontra-se, portanto, em pouco mais de um décimo dos registros.
 
@@ -103,13 +103,13 @@ O atropelamento de pedestre constitui a segunda modalidade crítica, com a maior
 | Colisão traseira | 14.360 | 19,8% | 683 | 11,3% | 4,3% |
 | Saída de leito carroçável | 10.209 | 14,1% | 700 | 11,6% | 5,9% |
 | Colisão transversal | 9.306 | 12,8% | 481 | 8,0% | 4,6% |
-| **Colisão frontal** | **4.739** | **6,5%** | **1.863** | **30,8%** | **29,4%** |
+| **Colisão frontal** | **4.739** | **6,5%** | **1.863** | **30,8%** | **29,5%** |
 | **Atropelamento de pedestre** | **3.057** | **4,2%** | **919** | **15,2%** | **29,5%** |
 | Incêndio | 1.771 | 2,4% | 0 | 0,0% | 0,0% |
 
 *Tabela 4: Modalidades de maior volume e de maior letalidade. As duas linhas destacadas somam 10,7% dos acidentes e 46% das mortes. Fonte: PRF.*
 
-A constatação altera substantivamente a formulação de políticas públicas de segurança viária. O combate genérico ao acidente mostra-se pouco eficiente. O que efetivamente reduz a mortalidade é a atuação dirigida sobre duas modalidades específicas: no caso da colisão frontal, isso implica duplicação de pista e instalação de barreira física central; no caso do atropelamento, implica passarelas, travessias iluminadas e moderação de velocidade em trechos de perímetro urbano. Registra-se, por fim, que os 1.771 incêndios em veículos não resultaram em nenhum óbito, o que reforça a interpretação de que a energia da colisão, e não o veículo em si, constitui o fator determinante da mortalidade.
+A constatação altera substantivamente a formulação de políticas públicas de segurança viária. O combate genérico ao acidente mostra-se pouco eficiente. A atuação mais promissora é a dirigida a duas modalidades específicas: no caso da colisão frontal, isso implica duplicação de pista e instalação de barreira física central; no caso do atropelamento, implica passarelas, travessias iluminadas e moderação de velocidade em trechos de perímetro urbano. Registra-se, por fim, que os 1.771 incêndios em veículos não resultaram em nenhum óbito, o que é compatível com a hipótese de que a energia da colisão pesa mais na mortalidade do que o veículo em si.
 
 ## 6. A concentração por rodovia federal
 
@@ -130,13 +130,13 @@ O padrão identificado entre as unidades federativas reproduz-se no recorte por 
 
 *Tabela 5: Rodovias de maior volume comparadas às de maior letalidade. Consideraram-se apenas as BRs com 500 ou mais acidentes. Fonte: PRF.*
 
-Configuram-se, portanto, duas listas de prioridade distintas, que demandam intervenções de naturezas diferentes. Nas BR-101 e BR-116 o desafio é de gestão de fluxo, uma vez que o volume elevado gera grande número de ocorrências de baixa gravidade. Nas BR-222, BR-316 e BR-135 o desafio é de sobrevivência, dado que aproximadamente uma em cada cinco ocorrências resulta em óbito.
+Configuram-se, portanto, duas listas de prioridade distintas, que demandam intervenções de naturezas diferentes. Nas BR-101 e BR-116 o desafio é de gestão de fluxo, uma vez que o volume elevado gera grande número de ocorrências de baixa gravidade. Nas BR-222, BR-316 e BR-135 o desafio é de sobrevivência, dado que entre 14,7% e 18,2% das ocorrências resultam em morte.
 
 ## 7. A distribuição temporal: sazonalidade das ocorrências
 
 A série mensal do período responde a uma dimensão que os recortes anteriores não alcançam: a variação do risco ao longo do ano. Também nesse plano volume e gravidade não se comportam de maneira solidária.
 
-Dezembro concentra o maior volume, com 6.788 acidentes, resultado compatível com o período de festas, férias e deslocamento para o litoral. Fevereiro apresenta o menor volume, com 5.287 ocorrências. O mês de maior risco, contudo, não é dezembro, mas maio, que registra letalidade de 8,3% e 574 óbitos, segundo maior número absoluto do ano, obtido a partir de volume sensivelmente inferior ao de dezembro. O período concentra feriados prolongados e corresponde à redução da duração do dia no Centro-Sul, condição que amplia a exposição ao tráfego noturno em pista simples.
+Dezembro concentra o maior volume, com 6.788 acidentes, resultado compatível com o período de festas, férias e deslocamento para o litoral. Fevereiro apresenta o menor volume, com 5.287 ocorrências. O mês de maior risco, contudo, não é dezembro, mas maio, que registra letalidade de 8,3% e 574 óbitos, o maior número absoluto do ano, obtido a partir de volume sensivelmente inferior ao de dezembro. Feriados prolongados e a redução da duração do dia no Centro-Sul são hipóteses a verificar, pois a base não mede a exposição ao tráfego.
 
 Na comparação entre semestres, o segundo apresenta desempenho nitidamente inferior: 37.750 acidentes e 3.154 óbitos entre julho e dezembro, contra 34.779 acidentes e 2.889 óbitos no primeiro semestre, o que representa elevação de 8,5% no volume e de 9,2% na mortalidade. O dado sustenta a recomendação de concentrar campanhas educativas e operações de fiscalização no calendário de maior risco, em detrimento de sua distribuição uniforme ao longo do ano. A representação gráfica da série consta do notebook que acompanha este relatório.
 
@@ -144,13 +144,13 @@ Na comparação entre semestres, o segundo apresenta desempenho nitidamente infe
 
 A fim de submeter a interpretação a teste, calculou-se a correlação entre os indicadores. O coeficiente entre acidentes por 100 mil habitantes e taxa de letalidade é de -0,55, portanto negativo e de magnitude moderada a forte. O resultado indica que as unidades federativas em que se registram mais acidentes por habitante são, em média, aquelas em que menor proporção deles resulta em morte.
 
-Simultaneamente, a correlação entre acidentes por 100 mil habitantes e mortos por 100 mil habitantes é de +0,73, positiva e forte. A leitura conjunta dos dois coeficientes conduz à conclusão mais precisa que os dados autorizam: o volume elevado de ocorrências continua produzindo mortes em termos populacionais, o que afasta qualquer complacência em estados como Santa Catarina; a violência de cada acidente, contudo, constitui problema autônomo, determinado por infraestrutura e capacidade de socorro, e não por intensidade de tráfego. Trata-se de dois fenômenos distintos, que demandam instrumentos igualmente distintos.
+Simultaneamente, a correlação entre acidentes por 100 mil habitantes e mortos por 100 mil habitantes é de +0,73, positiva e forte. A leitura conjunta dos dois coeficientes conduz à conclusão mais precisa que os dados autorizam: o volume elevado de ocorrências continua produzindo mortes em termos populacionais, o que afasta qualquer complacência em estados como Santa Catarina; a violência de cada acidente, contudo, constitui problema autônomo, possivelmente ligado a infraestrutura e capacidade de socorro, hipótese que a base não permite testar sem dados de tráfego. Trata-se de dois fenômenos distintos, que demandam instrumentos igualmente distintos.
 
 ## 9. Conclusões
 
 A análise dos dados permite consolidar quatro conclusões principais.
 
-- **A frequência de acidentes não se converte diretamente em mortalidade.** Santa Catarina evidencia o argumento: rodovias saturadas, predominância de colisões de fluxo lento e letalidade de 4,6%. Maranhão e Pará apresentam frequência bruta muito inferior, porém probabilidade de óbito aproximadamente quatro vezes maior, atribuível a deficiências de infraestrutura e de atendimento de emergência.
+- **A frequência de acidentes não se converte diretamente em mortalidade.** Santa Catarina evidencia o argumento: rodovias saturadas, predominância de colisões de fluxo lento e letalidade de 4,6%. Maranhão e Pará apresentam frequência bruta muito inferior, porém probabilidade de óbito aproximadamente quatro vezes maior, compatível com a hipótese de deficiências de infraestrutura e de atendimento de emergência.
 
 - **A modalidade da colisão é mais determinante que a unidade federativa.** Colisão frontal e atropelamento de pedestre representam 10,7% das ocorrências e 46% das mortes. Políticas que não atuem especificamente sobre essas duas modalidades tendem a alocar recursos em segmentos de baixo retorno em vidas preservadas.
 
@@ -166,7 +166,7 @@ A primeira é de cobertura: a base contempla exclusivamente rodovias federais, e
 
 A segunda diz respeito ao denominador das taxas padronizadas. O cálculo por 100 mil habitantes utiliza a população residente, e não o volume de tráfego ou a frota circulante. Estados que funcionam como corredores de passagem, como Tocantins e Mato Grosso, recebem fluxo de longa distância não representado em sua população, o que possivelmente superestima o risco atribuído ao morador local. A taxa por veículo ou por quilômetro percorrido constituiria indicador mais preciso, ainda que indisponível nesta base.
 
-A terceira refere-se à ausência de variáveis causais. Os registros não informam consumo de álcool, excesso de velocidade, fadiga ou condições meteorológicas. Consequentemente, as explicações formuladas ao longo do relatório quanto a infraestrutura e tempo de socorro possuem natureza de hipótese compatível com os dados, e não de causalidade demonstrada.
+A terceira refere-se à medição incompleta de fatores causais. Os registros não medem consumo de álcool, velocidade ou fadiga, que aparecem apenas quando apontados como causa do acidente; a condição meteorológica é registrada, mas não foi analisada neste relatório. Consequentemente, as explicações formuladas ao longo do relatório quanto a infraestrutura e tempo de socorro possuem natureza de hipótese compatível com os dados, e não de causalidade demonstrada.
 
 A quarta é de natureza operacional: o registro de óbitos reflete as mortes apuradas no âmbito da ocorrência, de modo que falecimentos posteriores em ambiente hospitalar podem não estar integralmente computados. A letalidade real tende, portanto, a ser marginalmente superior à aqui apresentada, com efeito presumivelmente mais acentuado nas regiões de maior distância até unidades de alta complexidade.
 
@@ -174,4 +174,4 @@ A própria base permite três desdobramentos capazes de ampliar as conclusões o
 
 > **Fonte e reprodutibilidade**
 >
-> Os dados provêm de **atividade2_completo.xlsx**, referente às ocorrências registradas pela Polícia Rodoviária Federal em rodovias federais no ano de 2025, cruzadas com a estimativa populacional do IBGE para o mesmo período. As tabelas e o gráfico apresentados são integralmente reproduzidos pelo notebook **analise_acidentes_prf_2025.ipynb**.
+> Os dados provêm de **atividade2_completo.xlsx**, referente às ocorrências registradas pela Polícia Rodoviária Federal em rodovias federais no ano de 2025, cruzadas com a estimativa populacional do IBGE para o mesmo período. As tabelas e o gráfico apresentados são integralmente reproduzidos pelo notebook **analise_acidentes_prf_2025 (2).ipynb**.

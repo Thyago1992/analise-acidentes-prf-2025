@@ -57,9 +57,13 @@ Mensagens sobre os principais resultados, sumário comentado do relatório e reg
 
 ### 9️⃣ Unidade 9 - Fechamento do projeto
 
-Inventário dos artefatos, auditoria das bases, relatório gerencial e apresentação executiva.
+Inventário dos artefatos, auditoria das bases, revisão das regras, fechamento, relatório gerencial e apresentação executiva.
 
 - ✅ Inventário em `Unidade 9/atividade1_inventario_projeto.pdf`
+- 🔎 Auditoria em `Unidade 9/atividade2_auditoria_bases.pdf`
+- 📏 Revisão das regras em `Unidade 9/atividade3_revisao_regras.pdf`
+- 🏁 Fechamento e roteiro de apresentação em `Unidade 9/atividade4_fechamento_apresentacao.md`
+- 🧪 Script de validação em `Unidade 9/validar_entrega.py`
 - 📑 Relatório gerencial em `Unidade 9/relatorio_gerencial.pdf` (e `.docx`)
 - 🎤 Apresentação executiva em `Unidade 9/apresentacao_final.pptx`
 - 🌳 Figura da árvore em `Unidade 9/arvore_decisao.png`
@@ -126,8 +130,9 @@ Instale as dependências Python uma vez, na raiz do repositório: `pip install -
 1. Leia os três PDFs em `Unidade 8/`, na ordem das atividades. Não há código para executar.
 ### 9️⃣ Unidade 9 - Entregas finais
 1. Consulte o inventário em `Unidade 9/atividade1_inventario_projeto.pdf`.
-2. Leia `Unidade 9/relatorio_gerencial.pdf`.
-3. Apresente `Unidade 9/apresentacao_final.pptx`.
+2. Rode `python "Unidade 9/validar_entrega.py"` na raiz do repositório para conferir os valores de referência.
+3. Leia `Unidade 9/relatorio_gerencial.pdf`.
+4. Apresente `Unidade 9/apresentacao_final.pptx`, com o roteiro de `Unidade 9/atividade4_fechamento_apresentacao.md`.
 ## 📎 Mais detalhes
 - Contexto e decisões de negócio: `Unidade 1/01_compreensao_negocio.md`
 - Colunas e decisões técnicas: `Unidade 3/dicionario_dados.md` e `Unidade 4/decisoes_tratamento_modulo4.md`

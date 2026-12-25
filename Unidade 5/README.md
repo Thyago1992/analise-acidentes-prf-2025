@@ -14,7 +14,7 @@ Esta pasta reúne duas entregas independentes sobre o mesmo tema: a letalidade d
 | `PRF_2025_KPIs_Graficos_4.ipynb` | Notebook com o processamento dos dados e geração dos gráficos dos 5 KPIs | Francisco Lucas, Thyago Antonio & Alex Lopes |
 | `relatorio-analitico-acidentes-prf-2025-v6.pdf` | Relatório analítico (EDA) individual sobre acidentes e mortes nas rodovias federais, com análise geográfica, temporal, bivariada e correlação de Pearson | Thyago Antonio Sampaio Valadares |
 | `relatorio-prf-2025-v6.md` | Relatório analítico em dupla sobre o mesmo tema (volume, letalidade, risco por habitante, tipo de colisão, rodovia, sazonalidade e correlação) | Alex Lopes & Thyago Antonio |
-| `analise_acidentes_prf_2025__2_.ipynb` | Notebook que lê a planilha `atividade2_completo.xlsx` e reproduz as tabelas do relatório em dupla | Alex Lopes & Thyago Antonio |
+| `analise_acidentes_prf_2025 (2).ipynb` | Notebook que lê a planilha `atividade2_completo.xlsx` e reproduz as tabelas do relatório em dupla | Alex Lopes & Thyago Antonio |
 
 ## Entrega 1: Apresentação dos 5 KPIs
 
@@ -53,10 +53,10 @@ Os dois relatórios seguem a mesma base de dados e chegam às mesmas conclusões
 ### Principais achados
 
 - **Volume e letalidade contam histórias diferentes.** Minas Gerais e Santa Catarina lideram em número de acidentes, mas com letalidade baixa. Estados do Norte e Nordeste (Maranhão, Pará, Roraima) têm bem menos acidentes, porém letalidade até 4x maior.
-- **O tipo de colisão explica a gravidade melhor do que o estado.** Colisão frontal e atropelamento de pedestre somam apenas 10,7% dos acidentes, mas concentram 46% das mortes (letalidade de 29,4% e 29,5%, contra 4,3% da colisão traseira, o tipo mais comum).
+- **O tipo de colisão explica a gravidade melhor do que o estado.** Colisão frontal e atropelamento de pedestre somam apenas 10,7% dos acidentes, mas concentram 46% das mortes (letalidade de 29,5% em ambos, contra 4,3% da colisão traseira, o tipo mais comum).
 - **Risco por habitante e letalidade são medidas distintas.** Tocantins e Mato Grosso têm o maior risco de morte por 100 mil habitantes (6,4 e 6,2), enquanto Maranhão, Pará e Roraima têm a maior letalidade por acidente (18,7%, 17,3% e 16,2%).
-- **Sazonalidade:** dezembro concentra o maior volume de acidentes (6.788), mas maio é o mês mais letal (8,3%), por conta de feriados prolongados em rodovias de pista simples.
-- **Correlação de Pearson:** acidentes por 100 mil habitantes correlacionam negativamente com letalidade (r = -0,55) e positivamente com mortos por 100 mil habitantes (r = +0,73), ou seja, mais tráfego reduz a letalidade média, mas ainda aumenta o total de mortes.
+- **Sazonalidade:** dezembro concentra o maior volume de acidentes (6.788), mas maio é o mês mais letal (8,3%). Feriados prolongados são uma hipótese a verificar.
+- **Correlação de Pearson:** acidentes por 100 mil habitantes correlacionam negativamente com letalidade (r = -0,55) e positivamente com mortos por 100 mil habitantes (r = +0,73): estados com mais acidentes por habitante tendem a ter menor letalidade, mas mais mortes por habitante.
 
 ## Metodologia
 

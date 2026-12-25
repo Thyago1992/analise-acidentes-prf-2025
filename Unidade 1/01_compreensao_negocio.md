@@ -81,17 +81,11 @@ excluídas da base modelável na Unidade 4.
 
 ### Hipóteses iniciais
 
-<!-- EDITAR: registre aqui as 5 a 8 hipóteses levantadas em grupo ANTES de olhar
-os dados. O valor delas está justamente em terem sido escritas antes, para depois
-comparar percepção inicial com evidência. Modelo de escrita abaixo. -->
-
 | # | Hipótese | Confirmada pelos dados? |
 |---|---|---|
-| 1 | Acidentes noturnos têm maior chance de serem fatais que os diurnos | a verificar |
-| 2 | Colisões frontais são o tipo mais letal | a verificar |
-| 3 | Pistas simples concentram desfechos mais graves que pistas duplas | a verificar |
-| 4 | | |
-| 5 | | |
+| 1 | Acidentes noturnos têm maior chance de serem fatais que os diurnos | Sim: 10,18% na plena noite contra 5,07% no pleno dia |
+| 2 | Colisões frontais são o tipo mais letal | Em parte: 29,46%, praticamente empatadas com o atropelamento de pedestre (29,51%) |
+| 3 | Pistas simples concentram desfechos mais graves que pistas duplas | Sim: 9,86% na pista simples contra 4,88% na dupla |
 
 ## 5. Limites e Relação com o CRISP-DM
 
@@ -109,9 +103,6 @@ comparar percepção inicial com evidência. Modelo de escrita abaixo. -->
 - Os dados descrevem associação, não causalidade. Nenhuma conclusão deste projeto
   afirma que um fator causa a morte no acidente.
 
-<!-- EDITAR: acrescente aqui qualquer limitação específica que vocês discutiram
-em aula. -->
-
 ### Relação com as fases do CRISP-DM
 
 | Fase | Onde acontece neste projeto |
@@ -119,6 +110,6 @@ em aula. -->
 | Entendimento do negócio | Este documento (Unidade 1) |
 | Entendimento dos dados | Exploração no Excel (Unidade 2) e consultas SQL (Unidade 3) |
 | Preparação dos dados | Notebook em Python (Unidade 4), com base analítica e base modelável |
-| Modelagem | Etapa seguinte, árvore de decisão explicável sobre a base modelável |
-| Avaliação | Comparação das hipóteses da seção 4 com a evidência obtida |
-| Implantação | Dashboard em Power BI alimentado pela base analítica |
+| Modelagem | Árvore de decisão explicável sobre a base modelável (Unidade 7) |
+| Avaliação | Comparação das hipóteses da seção 4 com a evidência obtida e avaliação do modelo (Unidade 7) |
+| Implantação | Dashboard em Power BI (Unidade 6), relatório e apresentação (Unidade 9) |
