@@ -26,6 +26,17 @@ Apresentação com as cinco dimensões-chave do risco de fatalidade em rodovias 
 - 📑 Apresentação em `Unidade 5/apresentacao_kpis_prf_2025-v5.pdf`
 - 🐍 Notebook em `Unidade 5/PRF_2025_KPIs_Graficos_4.ipynb`
 - 📘 Documentação da etapa em `Unidade 5/README.md`
+
+### 6️⃣ Unidade 6 - Dashboard em Power BI
+
+Planejamento das perguntas do painel, dashboard em Power BI sobre os acidentes fatais e hipóteses levantadas a partir dos resultados.
+
+- 📊 Dashboard em `Unidade 6/dadosPRF2025_dashboard_v8.pbix`
+- 🗃 Arquivo Power BI `Unidade 6/dadosPRF2025.pbix`
+- 📝 Planejamento em `Unidade 6/atividade1_planejamento_dashboard.pdf`
+- 💡 Hipóteses em `Unidade 6/hipoteses_acidentes_fatais_prf2025.pdf`
+- 🖼 Capturas de tela na pasta `Unidade 6/`
+
 ## 🗂 Estrutura do repositório
 ```
 analise-acidentes-prf-2025/
@@ -34,6 +45,7 @@ analise-acidentes-prf-2025/
 ├── Unidade 3/        # consultas SQL e resultados exportados
 ├── Unidade 4/        # preparação de dados em Python
 ├── Unidade 5/         # análise de KPIs e apresentação de resultados
+├── Unidade 6/        # dashboard em Power BI
 └── dados_brutos/     # CSV original da PRF (nunca sobrescrever)
 ```
 ## 🚀 Como reproduzir
