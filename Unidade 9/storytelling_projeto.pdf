@@ -1,0 +1,134 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 3795 >>
+stream
+BT /F2 20 Tf 50 790 Td (Storytelling do projeto) Tj ET
+BT /F1 13 Tf 50 763 Td (An\341lise de Acidentes da PRF 2025) Tj ET
+BT /F1 11 Tf 50 743 Td (Thyago Antonio Sampaio Valadares) Tj ET
+BT /F2 13 Tf 50 707 Td (1 em cada 14 acidentes tem morte) Tj ET
+BT /F1 11 Tf 50 687 Td (Em 2025, a Pol\355cia Rodovi\341ria Federal registrou 72.529 acidentes nas rodovias federais. Em) Tj ET
+BT /F1 11 Tf 50 669 Td (5.210 deles houve pelo menos uma morte, num total de 6.043 mortos e 89.593 v\355timas. Isso) Tj ET
+BT /F1 11 Tf 50 651 Td (quer dizer que 7,18% dos acidentes foram fatais: mais ou menos 1 em cada 14. A pergunta que) Tj ET
+BT /F1 11 Tf 50 633 Td (guiou o projeto inteiro foi simples de fazer e dif\355cil de responder: o que est\341 associado a) Tj ET
+BT /F1 11 Tf 50 615 Td (esses casos? N\343o basta saber onde h\341 mais acidentes. \311 preciso separar frequ\352ncia de) Tj ET
+BT /F1 11 Tf 50 597 Td (gravidade, porque o acidente mais comum n\343o \351 o mais letal.) Tj ET
+BT /F2 13 Tf 50 561 Td (De onde vieram os dados) Tj ET
+BT /F1 11 Tf 50 541 Td (A fonte \351 a base aberta da PRF, o DATATRAN 2025. Cada linha \351 um acidente, com informa\347\365es) Tj ET
+BT /F1 11 Tf 50 523 Td (como rodovia, munic\355pio, estado, m\352s, causa registrada, tipo de acidente, fase do dia,) Tj ET
+BT /F1 11 Tf 50 505 Td (condi\347\343o do tempo e tipo de pista. A partir dela foi criada a vari\341vel acidente_fatal, que) Tj ET
+BT /F1 11 Tf 50 487 Td (vale 1 quando h\341 pelo menos um morto e 0 quando n\343o h\341. S\343o 5.210 casos com valor 1 e 67.319) Tj ET
+BT /F1 11 Tf 50 469 Td (com valor 0. Toda compara\347\343o do projeto usa os 7,18% como r\351gua: um grupo s\363 chama aten\347\343o) Tj ET
+BT /F1 11 Tf 50 451 Td (quando a propor\347\343o de fatais nele fica bem acima dessa taxa geral.) Tj ET
+BT /F2 13 Tf 50 415 Td (O caminho, unidade por unidade) Tj ET
+BT /F1 11 Tf 50 395 Td (O projeto seguiu a l\363gica do CRISP-DM, em nove unidades. Primeiro veio a compreens\343o do) Tj ET
+BT /F1 11 Tf 50 377 Td (problema: definir a pergunta, o p\372blico e o que contaria como resposta. Depois, a explora\347\343o) Tj ET
+BT /F1 11 Tf 50 359 Td (inicial em Excel, com tabelas din\342micas e os primeiros gr\341ficos. Na terceira unidade,) Tj ET
+BT /F1 11 Tf 50 341 Td (consultas SQL responderam \340s perguntas de volume e de propor\347\343o, com os resultados) Tj ET
+BT /F1 11 Tf 50 323 Td (exportados em arquivos separados. Na quarta, em Python, a base bruta foi tratada e virou) Tj ET
+BT /F1 11 Tf 50 305 Td (duas bases: uma anal\355tica, completa, para explorar e alimentar o painel, e uma model\341vel,) Tj ET
+BT /F1 11 Tf 50 287 Td (sem as vari\341veis que j\341 revelam o desfecho, como n\372mero de mortos e de feridos. Usar essas) Tj ET
+BT /F1 11 Tf 50 269 Td (vari\341veis seria vazamento de informa\347\343o: \351 como tentar prever o resultado olhando o placar) Tj ET
+BT /F1 11 Tf 50 251 Td (final.) Tj ET
+BT /F2 13 Tf 50 215 Td (O que a explora\347\343o mostrou) Tj ET
+BT /F1 11 Tf 50 195 Td (Com as bases prontas, a quinta unidade mediu os indicadores e a sexta transformou os) Tj ET
+BT /F1 11 Tf 50 177 Td (resultados em um dashboard no Power BI. Apareceu a\355 a primeira grande li\347\343o do projeto:) Tj ET
+BT /F1 11 Tf 50 159 Td (frequ\352ncia n\343o \351 risco. Minas Gerais concentra o maior n\372mero de acidentes, 9.570, mas 647) Tj ET
+BT /F1 11 Tf 50 141 Td (foram fatais, ou 6,76%, abaixo da taxa geral. J\341 o Maranh\343o registrou 1.262 acidentes e 236) Tj ET
+BT /F1 11 Tf 50 123 Td (fatais, ou 18,70%. Isso n\343o prova que o Maranh\343o seja o estado mais perigoso, porque falta o) Tj ET
+BT /F1 11 Tf 50 105 Td (fluxo de ve\355culos para comparar, mas mostra que olhar s\363 para o volume esconde onde a) Tj ET
+BT /F1 11 Tf 50 87 Td (gravidade se concentra.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4152 >>
+stream
+BT /F2 13 Tf 50 790 Td (Comuns de um lado, letais do outro) Tj ET
+BT /F1 11 Tf 50 770 Td (A colis\343o traseira lidera em volume, mas s\363 4,3% dos casos s\343o fatais. Do outro lado est\343o a) Tj ET
+BT /F1 11 Tf 50 752 Td (colis\343o frontal e o atropelamento de pedestre: 1.396 de 4.739 colis\365es frontais foram) Tj ET
+BT /F1 11 Tf 50 734 Td (fatais, 29,46%, e 902 de 3.057 atropelamentos foram fatais, 29,51%. Ou seja, quase 1 em cada) Tj ET
+BT /F1 11 Tf 50 716 Td (3. O hor\341rio e o lugar tamb\351m pesam. Em pleno dia, 5,1% dos acidentes s\343o fatais. Na plena) Tj ET
+BT /F1 11 Tf 50 698 Td (noite, 10,2%, e no amanhecer, 11,2%. No trecho rural, 9,1% s\343o fatais, contra 4,6% no trecho) Tj ET
+BT /F1 11 Tf 50 680 Td (urbano. A hist\363ria come\347a a se desenhar: o perigo mora na combina\347\343o de tipo de acidente,) Tj ET
+BT /F1 11 Tf 50 662 Td (escurid\343o e estrada fora da cidade.) Tj ET
+BT /F2 13 Tf 50 626 Td (A \341rvore de decis\343o juntou as pe\347as) Tj ET
+BT /F1 11 Tf 50 606 Td (Na s\351tima unidade, uma \341rvore de decis\343o combinou as vari\341veis e transformou os achados) Tj ET
+BT /F1 11 Tf 50 588 Td (soltos em regras. Para n\343o apoiar conclus\365es em poucos casos, s\363 entraram regras que cobrem) Tj ET
+BT /F1 11 Tf 50 570 Td (pelo menos 1% dos acidentes, cerca de 725 registros. Quatro situa\347\365es se destacaram. A) Tj ET
+BT /F1 11 Tf 50 552 Td (primeira \351 a colis\343o frontal em trecho rural com causa registrada como contram\343o: 520 de) Tj ET
+BT /F1 11 Tf 50 534 Td (1.117 acidentes foram fatais, 46,6%. A segunda \351 o atropelamento de pedestre em trecho rural) Tj ET
+BT /F1 11 Tf 50 516 Td (fora do pleno dia: 409 de 885, 46,2%. A terceira \351 a colis\343o frontal rural sem contram\343o:) Tj ET
+BT /F1 11 Tf 50 498 Td (660 de 2.242, 29,4%. A quarta \351 o atropelamento urbano fora do pleno dia: 321 de 1.133,) Tj ET
+BT /F1 11 Tf 50 480 Td (28,3%.) Tj ET
+BT /F2 13 Tf 50 444 Td (O n\372mero que resume o projeto) Tj ET
+BT /F1 11 Tf 50 424 Td (Juntas, essas quatro situa\347\365es somam 5.377 acidentes, apenas 7,4% do total, mas concentram) Tj ET
+BT /F1 11 Tf 50 406 Td (1.910 acidentes fatais, 36,7% de todos os fatais de 2025. \311 esse o cora\347\343o da hist\363ria: uma) Tj ET
+BT /F1 11 Tf 50 388 Td (fatia pequena dos acidentes responde por mais de um ter\347o das mortes nas rodovias federais.) Tj ET
+BT /F1 11 Tf 50 370 Td (Se a preven\347\343o precisa escolher por onde come\347ar, \351 por a\355: colis\343o frontal em trecho rural) Tj ET
+BT /F1 11 Tf 50 352 Td (e atropelamento de pedestre fora do pleno dia, no campo e na cidade.) Tj ET
+BT /F2 13 Tf 50 316 Td (Da an\341lise para a comunica\347\343o) Tj ET
+BT /F1 11 Tf 50 296 Td (As unidades 8 e 9 cuidaram de transformar n\372mero em decis\343o. Os resultados viraram mensagens) Tj ET
+BT /F1 11 Tf 50 278 Td (curtas, um relat\363rio gerencial e uma apresenta\347\343o executiva, sempre com tr\352s cuidados de) Tj ET
+BT /F1 11 Tf 50 260 Td (escrita: toda propor\347\343o aparece com o denominador, frequ\352ncia nunca \351 tratada como risco e) Tj ET
+BT /F1 11 Tf 50 242 Td (associa\347\343o nunca \351 vendida como causa. O fechamento incluiu invent\341rio dos arquivos,) Tj ET
+BT /F1 11 Tf 50 224 Td (auditoria das bases e revis\343o das regras, para garantir que relat\363rio, dashboard e slides) Tj ET
+BT /F1 11 Tf 50 206 Td (contem a mesma hist\363ria, com os mesmos n\372meros.) Tj ET
+BT /F2 13 Tf 50 170 Td (O que os dados n\343o dizem) Tj ET
+BT /F1 11 Tf 50 150 Td (Este projeto descreve associa\347\365es, n\343o causas. Dizer que a contram\343o aparece associada a) Tj ET
+BT /F1 11 Tf 50 132 Td (46,6% de fatalidade n\343o prova, sozinho, o mecanismo de cada acidente. Os dados s\343o de um) Tj ET
+BT /F1 11 Tf 50 114 Td (\372nico ano, a causa \351 registrada depois da apura\347\343o e n\343o h\341 informa\347\343o de fluxo de ve\355culos,) Tj ET
+BT /F1 11 Tf 50 96 Td (ilumina\347\343o de cada trecho ou efetivo de fiscaliza\347\343o. O modelo tamb\351m n\343o prev\352 o destino de) Tj ET
+BT /F1 11 Tf 50 78 Td (um acidente individual: ele serve para enxergar grupos onde a gravidade se concentra. Antes) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 855 >>
+stream
+BT /F1 11 Tf 50 790 Td (de qualquer a\347\343o, \351 preciso localizar os trechos cr\355ticos e conferir as condi\347\365es reais de) Tj ET
+BT /F1 11 Tf 50 772 Td (cada um.) Tj ET
+BT /F2 13 Tf 50 736 Td (Fechamento) Tj ET
+BT /F1 11 Tf 50 716 Td (No fim, a hist\363ria \351 esta: em 2025, morrer numa rodovia federal n\343o foi um risco espalhado) Tj ET
+BT /F1 11 Tf 50 698 Td (por igual. Ele se concentrou em poucas situa\347\365es bem definidas, ligadas \340 colis\343o frontal no) Tj ET
+BT /F1 11 Tf 50 680 Td (trecho rural e ao pedestre fora do pleno dia. O projeto come\347ou com uma planilha de 72.529) Tj ET
+BT /F1 11 Tf 50 662 Td (linhas e terminou com um mapa claro de onde olhar primeiro. \311 isso que os dados sustentam, e) Tj ET
+BT /F1 11 Tf 50 644 Td (\351 a partir da\355 que qualquer decis\343o de preven\347\343o deveria come\347ar.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000225 00000 n 
+0000000327 00000 n 
+0000004174 00000 n 
+0000004310 00000 n 
+0000008514 00000 n 
+0000008650 00000 n 
+0000009556 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+9693
+%%EOF
