@@ -84,7 +84,7 @@ analise-acidentes-prf-2025/
 2. As tabelas dinâmicas e os gráficos já estão calculados sobre a aba `dados`. Se quiser recalcular, use Dados > Atualizar Tudo.
 ### 3️⃣ Unidade 3 - Consultas SQL
 1. Importe `dados_brutos/acidentes2025.csv` no SQLite (ou SQLiteOnline) como tabela `acidentes_prf_2025`.
-2. Rode `Unidade 3/modulo3_prf.sql` do início ao fim.
+2. No SQLiteOnline, rode `Unidade 3/modulo3_prf.sql`. Se a ferramenta mantiver o nome completo da coluna de clima (SQLite padrão), rode `Unidade 3/modulo3_prf_sqlite.sql`.
 3. Os resultados batem com os arquivos já exportados em `Unidade 3/resultados/`.
 ### 4️⃣ Unidade 4 - Preparação de dados em Python
 1. Abra `Unidade 4/modulo4_preparacao_dados.ipynb` num ambiente com pandas, numpy e matplotlib.
@@ -94,6 +94,17 @@ analise-acidentes-prf-2025/
 1. Abra `Unidade 5/PRF_2025_KPIs_Graficos_4.ipynb` num ambiente com pandas e matplotlib.
 2. Rode todas as células em ordem para gerar os gráficos dos 5 KPIs.
 3. Os resultados e as análises consolidadas estão em `Unidade 5/apresentacao_kpis_prf_2025-v5.pdf`.
+### 6️⃣ Unidade 6 - Dashboard
+1. Abra `Unidade 6/dashboard/dadosPRF2025_dashboard_v8.pbix` no Power BI Desktop (Windows). É a versão final.
+2. Se a atualização pedir o arquivo de origem, ajuste em Transformar dados > Configurações da fonte.
+3. Sem filtros, confira: 72.529 acidentes, 5.210 fatais, 7,18%.
+### 7️⃣ Unidade 7 - Árvore e regras
+1. Instale as dependências: `pip install -r requirements.txt`.
+2. Entre em `Unidade 7/resultados/` e rode `python ../scripts/arvore_decisao.py`, depois `avaliacao_modelo.py`, `regras_arvore_ranking.py` e `eda_vs_regras.py` do mesmo modo. Os scripts já leem a base em `dados_brutos/` e gravam as saídas na pasta atual.
+### 9️⃣ Unidade 9 - Entregas finais
+- `Unidade 9/relatorio_gerencial.pdf` (e `.docx`)
+- `Unidade 9/apresentacao_final.pptx`
+- `Unidade 9/atividade1_inventario_projeto.pdf`
 ## 📎 Mais detalhes
 - Contexto e decisões de negócio: `Unidade 1/01_compreensao_negocio.md`
 - Colunas e decisões técnicas: `Unidade 3/dicionario_dados.md` e `Unidade 4/decisoes_tratamento_modulo4.md`

@@ -17,7 +17,7 @@ A versão é confirmada pela primeira consulta do script e está registrada em
 ## Como executar o script
 
 1. Importe `dados_brutos/acidentes2025.csv` como tabela `acidentes_prf_2025`.
-2. Abra `sql/modulo3_prf.sql` e execute do início ao fim, na ordem.
+2. Abra `Unidade 3/modulo3_prf.sql` e execute do início ao fim, na ordem.
 3. O script cria a view `vw_acidentes_base`, com a coluna `acidente_fatal`,
    e todas as consultas seguintes leem dessa view.
 4. Exporte cada resultado em CSV com a numeração correspondente à questão.
