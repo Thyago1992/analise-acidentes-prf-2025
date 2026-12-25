@@ -48,8 +48,10 @@ Planejamento das perguntas do painel, dashboard em Power BI sobre os acidentes f
 
 ### 8️⃣ Unidade 8 - Comunicação dos resultados
 
-Regras da árvore de decisão reescritas em linguagem gerencial.
+Mensagens sobre os principais resultados, sumário comentado do relatório e regras da árvore de decisão em linguagem gerencial.
 
+- 💬 Mensagens em `Unidade 8/atividade1_mensagens_analiticas.pdf`
+- 🗒 Sumário em `Unidade 8/atividade2_esqueleto_relatorio.pdf`
 - 📄 Regras em `Unidade 8/atividade3_regras_gerenciais.pdf`
 
 ## 🗂 Estrutura do repositório
