@@ -9,22 +9,25 @@ Documento que define o problema central, o objetivo analítico, o público-alvo,
 📄 Documento em `Unidade 1/01_compreensao_negocio.md`
 ### 2️⃣ Unidade 2 - Exploração inicial em Excel
 Planilha com a primeira leitura da base: dados importados, dicionário resumido, tabelas dinâmicas e gráficos exploratórios, além das observações registradas durante a exploração. Foi onde as primeiras hipóteses ganharam evidência antes de partir para SQL e Python.
-📊 Planilha em `Unidade 2/modulo_02_excel_prf_thyago_antonio.xlsx`
+- 📊 Planilha em `Unidade 2/modulo_02_excel_prf_thyago_antonio.xlsx`
+- 📘 Documentação da etapa em `Unidade 2/README.md`
 ### 3️⃣ Unidade 3 - Consultas SQL
 Consultas SQL sobre a base bruta, com resultados exportados em CSV.
 - 🧾 Script comentado em `Unidade 3/modulo3_prf.sql`
+- 🧾 Versão para SQLite padrão em `Unidade 3/modulo3_prf_sqlite.sql`
 - 📘 Documentação da etapa em `Unidade 3/README_SQL.md`
 - 📖 Dicionário de dados em `Unidade 3/dicionario_dados.md`
 - 📁 Resultados em `Unidade 3/resultados/`
 ### 4️⃣ Unidade 4 - Preparação de dados em Python
-Notebook executável que padroniza, trata e transforma a base bruta, cria a variável-alvo `acidente_fatal` e gera dois produtos finais: uma base analítica completa (para EDA e Power BI) e uma base modelável sem data leakage (para a árvore de decisão).
+Notebook executável que padroniza, trata e transforma a base bruta, cria a variável-alvo `acidente_fatal` e gera dois produtos finais: uma base analítica completa (para EDA e Power BI) e uma base modelável sem data leakage (preparada para modelagem).
 - 🐍 Notebook em `Unidade 4/modulo4_preparacao_dados.ipynb`
-- 📁 Bases geradas em `Unidade 4/dados_tratados/`
+- 📁 Bases geradas e dicionário das variáveis criadas em `Unidade 4/dados_tratados/`
 - 📝 Decisões de tratamento em `Unidade 4/decisoes_tratamento_modulo4.md`
 ### 5️⃣ Unidade 5 - Análise de KPIs e apresentação de resultados
 Apresentação com as cinco dimensões-chave do risco de fatalidade em rodovias federais (tipo de pista, causa do acidente, período do dia, condição climática e atropelamento de pedestres), com gráficos gerados a partir da base tratada e um painel-resumo comparando os piores cenários de cada KPI contra a taxa geral de letalidade.
 - 📑 Apresentação em `Unidade 5/apresentacao_kpis_prf_2025-v5.pdf`
 - 🐍 Notebook em `Unidade 5/PRF_2025_KPIs_Graficos_4.ipynb`
+- 📄 Relatório analítico em `Unidade 5/relatorio-analitico-acidentes-prf-2025-v6.pdf` (e `relatorio-prf-2025-v6.md`)
 - 📘 Documentação da etapa em `Unidade 5/README.md`
 
 ### 6️⃣ Unidade 6 - Dashboard em Power BI
@@ -38,7 +41,7 @@ Planejamento das perguntas do painel, dashboard em Power BI sobre os acidentes f
 
 ### 7️⃣ Unidade 7 - Árvore de decisão e regras
 
-Árvore de decisão para explicar os acidentes fatais, com auditoria das variáveis, avaliação do modelo, regras ordenadas por Lift e comparação com a análise exploratória.
+Árvore de decisão para explicar os acidentes fatais, com auditoria das variáveis, avaliação do modelo, regras ordenadas por Lift e comparação com a análise exploratória. Os scripts partem da base bruta e usam 13 variáveis explicativas, sem variáveis de desfecho.
 
 - 🐍 Scripts em `Unidade 7/scripts/`
 - 📑 Relatórios em `Unidade 7/relatorios/`
@@ -54,9 +57,21 @@ Mensagens sobre os principais resultados, sumário comentado do relatório e reg
 
 ### 9️⃣ Unidade 9 - Fechamento do projeto
 
-Inventário dos artefatos do projeto, com status e pendências.
+Inventário dos artefatos, auditoria das bases, relatório gerencial e apresentação executiva.
 
 - ✅ Inventário em `Unidade 9/atividade1_inventario_projeto.pdf`
+- 📑 Relatório gerencial em `Unidade 9/relatorio_gerencial.pdf` (e `.docx`)
+- 🎤 Apresentação executiva em `Unidade 9/apresentacao_final.pptx`
+- 🌳 Figura da árvore em `Unidade 9/arvore_decisao.png`
+- 📘 Documentação da etapa em `Unidade 9/README.md`
+
+#### 🔎 Auditoria das bases (atividade 2)
+
+- A base analítica (72.529 linhas, 44 colunas) mantém as variáveis de desfecho, necessárias aos indicadores.
+- A base modelável (72.529 linhas, 18 explicativas e o alvo) não contém `mortos`, `feridos`, `feridos_leves`, `feridos_graves`, `total_vitimas`, `indice_gravidade`, `acidente_grave`, `classificacao_acidente`, `ilesos`, `ignorados` nem `pessoas`, para evitar vazamento de dados.
+- O alvo `acidente_fatal` vale 1 quando `mortos >= 1`: 5.210 fatais e 67.319 não fatais (7,18%), sem violações da regra.
+- `causa_acidente` foi mantida com cautela, pois é registrada após a apuração do acidente.
+- Os CSVs tratados usam `;` como separador e ponto decimal em `km`.
 
 ## 🗂 Estrutura do repositório
 ```
@@ -64,7 +79,9 @@ analise-acidentes-prf-2025/
 ├── Unidade 1/        # compreensão do negócio
 ├── Unidade 2/        # exploração inicial em Excel
 ├── Unidade 3/        # consultas SQL e resultados exportados
+│   └── resultados/
 ├── Unidade 4/        # preparação de dados em Python
+│   └── dados_tratados/
 ├── Unidade 5/        # análise de KPIs e apresentação de resultados
 ├── Unidade 6/        # dashboard em Power BI
 │   ├── dashboard/
@@ -76,9 +93,13 @@ analise-acidentes-prf-2025/
 │   └── resultados/
 ├── Unidade 8/        # comunicação dos resultados
 ├── Unidade 9/        # fechamento do projeto
-└── dados_brutos/     # CSV original da PRF (nunca sobrescrever)
+├── dados_brutos/     # CSV original da PRF (nunca sobrescrever)
+└── requirements.txt  # dependências Python
 ```
 ## 🚀 Como reproduzir
+Instale as dependências Python uma vez, na raiz do repositório: `pip install -r requirements.txt`.
+### 1️⃣ Unidade 1 - Compreensão do negócio
+1. Leia `Unidade 1/01_compreensao_negocio.md`. Não há código para executar.
 ### 2️⃣ Unidade 2 - Exploração em Excel
 1. Abra `Unidade 2/modulo_02_excel_prf_thyago_antonio.xlsx`.
 2. As tabelas dinâmicas e os gráficos já estão calculados sobre a aba `dados`. Se quiser recalcular, use Dados > Atualizar Tudo.
@@ -99,16 +120,19 @@ analise-acidentes-prf-2025/
 2. Se a atualização pedir o arquivo de origem, ajuste em Transformar dados > Configurações da fonte.
 3. Sem filtros, confira: 72.529 acidentes, 5.210 fatais, 7,18%.
 ### 7️⃣ Unidade 7 - Árvore e regras
-1. Instale as dependências: `pip install -r requirements.txt`.
+1. Confirme que as dependências do `requirements.txt` estão instaladas.
 2. Entre em `Unidade 7/resultados/` e rode `python ../scripts/arvore_decisao.py`, depois `avaliacao_modelo.py`, `regras_arvore_ranking.py` e `eda_vs_regras.py` do mesmo modo. Os scripts já leem a base em `dados_brutos/` e gravam as saídas na pasta atual.
+### 8️⃣ Unidade 8 - Comunicação dos resultados
+1. Leia os três PDFs em `Unidade 8/`, na ordem das atividades. Não há código para executar.
 ### 9️⃣ Unidade 9 - Entregas finais
-- `Unidade 9/relatorio_gerencial.pdf` (e `.docx`)
-- `Unidade 9/apresentacao_final.pptx`
-- `Unidade 9/atividade1_inventario_projeto.pdf`
+1. Consulte o inventário em `Unidade 9/atividade1_inventario_projeto.pdf`.
+2. Leia `Unidade 9/relatorio_gerencial.pdf`.
+3. Apresente `Unidade 9/apresentacao_final.pptx`.
 ## 📎 Mais detalhes
 - Contexto e decisões de negócio: `Unidade 1/01_compreensao_negocio.md`
 - Colunas e decisões técnicas: `Unidade 3/dicionario_dados.md` e `Unidade 4/decisoes_tratamento_modulo4.md`
 - KPIs e análise de resultados: `Unidade 5/README.md`
+- Resultados consolidados: `Unidade 9/relatorio_gerencial.pdf`
 ## 👤 Autor
 Desenvolvido por **Thyago Antonio Sampaio Valadares**.
 [![GitHub](https://img.shields.io/badge/GitHub-Thyago1992-181717?style=flat&logo=github)](https://github.com/Thyago1992)
