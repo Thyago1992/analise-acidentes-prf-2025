@@ -22,3 +22,15 @@ python "Unidade 9/validar_entrega.py"
 ```
 
 O script compara a base bruta e as bases tratadas com os valores de referência.
+Ele não confere `id` único nem o número de colunas das bases tratadas.
+
+## Pendências conhecidas
+
+- Abrir o dashboard v8 no Power BI Desktop, conferir 72.529, 5.210 e 7,18% e
+  renomear o cartão de 8,33%, que é mortos por 100 acidentes, e não a taxa de
+  acidentes fatais.
+- Corrigir no arquivo-fonte do relatório analítico v6 da Unidade 5 os 5.209
+  fatais, os 1.395 da colisão frontal, os 617 da colisão traseira e as 115 BRs,
+  e exportar o PDF de novo. Os valores corretos são 5.210, 1.396, 619 e 114
+  rodovias identificadas, além de 167 registros sem rodovia identificada.
+- Confirmar que não há `id` repetido na base analítica.

@@ -45,7 +45,7 @@ de preparação de dados.
 | Temporais | `data_inversa`, `horario`, `dia_semana` | Padrões no tempo |
 | Geográficas | `uf`, `br`, `municipio`, `km` | Localização do problema |
 | Explicativas do acidente | `causa_acidente`, `tipo_acidente`, `fase_dia`, `tipo_pista`, `tracado_via`, `condicao_metereologica`, `uso_solo` | Contexto da ocorrência |
-| Gravidade e desfecho | `mortos`, `feridos`, `feridos_graves`, `pessoas`, `classificacao_acidente` | Consequências, não podem ser usadas como explicativas |
+| Gravidade e desfecho | `mortos`, `feridos`, `feridos_leves`, `feridos_graves`, `ilesos`, `ignorados`, `pessoas`, `classificacao_acidente` | Consequências, não podem ser usadas como explicativas |
 
 O último grupo merece atenção especial. Essas colunas descrevem o resultado do
 acidente e, portanto, carregam a própria resposta. Usá-las como variáveis
@@ -58,7 +58,7 @@ excluídas da base modelável na Unidade 4.
 |---|---|
 | Total de acidentes | 72.529 |
 | Acidentes fatais | 5.210 |
-| Taxa global de fatalidade | 7,2% |
+| Taxa global de fatalidade | 7,18% |
 | Total de mortos | 6.043 |
 
 ## 4. Perguntas Orientadoras e Hipóteses
@@ -70,7 +70,7 @@ excluídas da base modelável na Unidade 4.
 2. Como a taxa de fatalidade se distribui ao longo dos meses de 2025 e ao longo
    das faixas horárias do dia?
 3. Quais tipos de acidente apresentam taxa de fatalidade acima da média geral de
-   7,2%, e qual a magnitude dessa diferença?
+   7,18%, e qual a magnitude dessa diferença?
 4. Quais causas registradas pelo agente estão mais associadas a desfechos fatais?
 5. A condição meteorológica altera a taxa de fatalidade, ou apenas o volume de
    acidentes?
@@ -100,6 +100,8 @@ excluídas da base modelável na Unidade 4.
   equipamentos de segurança, estado do veículo ou condição do condutor.
 - Não há informação sobre o volume de tráfego de cada trecho, então uma rodovia
   pode aparecer no topo do ranking simplesmente por ter mais movimento.
+- Em 167 registros o campo `br` vale 0, sem rodovia identificada e sem mortos.
+  São 114 rodovias identificadas, e não 115: o valor 0 não é uma rodovia.
 - Os dados descrevem associação, não causalidade. Nenhuma conclusão deste projeto
   afirma que um fator causa a morte no acidente.
 
@@ -110,6 +112,6 @@ excluídas da base modelável na Unidade 4.
 | Entendimento do negócio | Este documento (Unidade 1) |
 | Entendimento dos dados | Exploração no Excel (Unidade 2) e consultas SQL (Unidade 3) |
 | Preparação dos dados | Notebook em Python (Unidade 4), com base analítica e base modelável |
-| Modelagem | Árvore de decisão explicável sobre a base modelável (Unidade 7) |
+| Modelagem | Árvore de decisão explicável (Unidade 7). Os scripts partem da base bruta e selecionam 13 variáveis explicativas, sem variáveis de desfecho. A base modelável da Unidade 4, com 18 explicativas e o alvo, não é o arquivo lido por esses scripts |
 | Avaliação | Comparação das hipóteses da seção 4 com a evidência obtida e avaliação do modelo (Unidade 7) |
-| Implantação | Dashboard em Power BI (Unidade 6), relatório e apresentação (Unidade 9) |
+| Implantação | Apresentação de KPIs (Unidade 5), dashboard em Power BI (Unidade 6), comunicação dos resultados (Unidade 8), relatório gerencial e apresentação final (Unidade 9) |

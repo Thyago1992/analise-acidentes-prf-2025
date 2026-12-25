@@ -6,7 +6,7 @@ Documentação da etapa SQL do projeto de análise de acidentes da PRF 2025.
 
 Dados Abertos da Polícia Rodoviária Federal, base DATATRAN, ano de 2025.
 Acidentes agrupados por ocorrência, uma linha por acidente.
-Arquivo bruto: `dados_brutos/acidentes2025.csv`, separador `;`, encoding UTF-8.
+Arquivo bruto: `dados_brutos/acidentes2025.csv`, separador `;`. O arquivo do repositório já está em UTF-8. O CSV original da PRF vem em ISO-8859-1 e foi convertido antes de entrar no repositório.
 
 ## Ferramenta e versão
 
@@ -16,11 +16,18 @@ A versão é confirmada pela primeira consulta do script e está registrada em
 
 ## Como executar o script
 
+Os caminhos abaixo são a partir da raiz do repositório.
+
 1. Importe `dados_brutos/acidentes2025.csv` como tabela `acidentes_prf_2025`.
-2. Abra `Unidade 3/modulo3_prf.sql` e execute do início ao fim, na ordem.
+2. Confira o nome real da coluna de clima depois da importação. Se ela ficou
+   `condicao_metereo`, abra `Unidade 3/modulo3_prf.sql`. Se ficou com o nome
+   completo, `condicao_metereologica`, abra `Unidade 3/modulo3_prf_sqlite.sql`.
+   Execute o script escolhido do início ao fim, na ordem.
 3. O script cria a view `vw_acidentes_base`, com a coluna `acidente_fatal`,
    e todas as consultas seguintes leem dessa view.
-4. Exporte cada resultado em CSV com a numeração correspondente à questão.
+4. Exporte cada resultado em CSV com o nome da tabela de arquivos gerados
+   abaixo. A numeração dos arquivos não é a mesma das questões: a questão 7,
+   por exemplo, vira `06_por_uf.csv`.
 
 ## Número de controle
 
@@ -54,7 +61,7 @@ Todos em `resultados/`, na ordem das questões do script.
 | 08_top30_municipio.csv | Top 30 municípios por volume de acidentes |
 | 09_evolucao_ano_mes.csv | Evolução mensal dos acidentes |
 | 10_tipo_acidente.csv | Letalidade por tipo de acidente |
-| 11_top30_causa_acidente.csv | Letalidade por causa registrada |
+| 11_top30_causa_acidente.csv | Top 30 causas por letalidade (mínimo de 100 ocorrências) |
 | 12_fase_dia.csv | Letalidade por fase do dia |
 | 13_condicao_metereo.csv | Letalidade por condição meteorológica |
 | 14_tipo_pista.csv | Letalidade por tipo de pista |
@@ -68,19 +75,29 @@ Todos em `resultados/`, na ordem das questões do script.
 - A variável-alvo `acidente_fatal` foi criada na view `vw_acidentes_base` com
   `CASE WHEN mortos >= 1 THEN 1 ELSE 0`, e não em cada consulta separada, para
   garantir que todas usem a mesma definição.
-- As consultas por categoria usam `HAVING COUNT(*) >= 100` como volume mínimo,
-  para não comparar percentuais calculados sobre poucos registros.
-- As consultas univariadas e bivariadas foram consolidadas: a mesma consulta
-  traz o volume (`COUNT(*)`) e o percentual de fatais (`perc_fatais`).
+- As consultas de letalidade por categoria (UF, tipo, causa, fase do dia,
+  condição meteorológica, tipo de pista, pista x fase do dia e lift) usam
+  `HAVING COUNT(*) >= 100` como volume mínimo, para não comparar percentuais
+  calculados sobre poucos registros. O top 30 de rodovias, o top 30 de
+  municípios, a evolução mensal e as duas views consolidadas não usam esse corte.
+- Nessas consultas de letalidade, volume (`COUNT(*)`) e percentual de fatais
+  (`perc_fatais`) vêm na mesma consulta.
 - Além dos cruzamentos pedidos, o script traz o lift por tipo de acidente, que
   mostra quantas vezes cada tipo é mais letal que a média geral da base.
 
 ## Limitações
 
-- O CSV original vem em ISO-8859-1 e foi convertido para UTF-8 antes da
-  importação, para evitar acentos corrompidos.
-- A ferramenta de importação corta nomes de coluna em 16 caracteres, então
-  `condicao_metereologica` virou `condicao_metereo` no banco.
+- O CSV original da PRF vem em ISO-8859-1. O arquivo do repositório já foi
+  convertido para UTF-8, para evitar acentos corrompidos na importação.
+- Na importação registrada, `condicao_metereologica` (22 caracteres) ficou
+  `condicao_metereo` (16 caracteres) no banco, mas `classificacao_acidente`,
+  também com 22 caracteres, manteve o nome completo, como mostra
+  `resultados/02_estrutura_tabela.csv`. Não é um corte geral em 16 caracteres:
+  confira o nome real da coluna de clima depois de importar e escolha o script
+  correspondente.
+- Em 167 registros o campo `br` vale 0, sem rodovia identificada e sem mortos.
+  O top 30 por mortos não é afetado, mas a contagem de rodovias deve excluir o
+  zero: são 114 rodovias identificadas.
 - A maioria das colunas foi importada como TEXT. A coluna `mortos` veio como
   INTEGER, então as consultas de letalidade não precisam de CAST.
 - Os percentuais indicam associação, não causalidade. Um tipo de acidente com

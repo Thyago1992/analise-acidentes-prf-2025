@@ -19,16 +19,17 @@ Consultas SQL sobre a base bruta, com resultados exportados em CSV.
 - 📖 Dicionário de dados em `Unidade 3/dicionario_dados.md`
 - 📁 Resultados em `Unidade 3/resultados/`
 ### 4️⃣ Unidade 4 - Preparação de dados em Python
-Notebook executável que padroniza, trata e transforma a base bruta, cria a variável-alvo `acidente_fatal` e gera dois produtos finais: uma base analítica completa (para EDA e Power BI) e uma base modelável sem data leakage (preparada para modelagem).
+Notebook executável que padroniza, trata e transforma a base bruta, cria a variável-alvo `acidente_fatal` e gera uma base analítica completa (para EDA e Power BI), uma base modelável sem data leakage e o dicionário das variáveis criadas.
 - 🐍 Notebook em `Unidade 4/modulo4_preparacao_dados.ipynb`
 - 📁 Bases geradas e dicionário das variáveis criadas em `Unidade 4/dados_tratados/`
 - 📝 Decisões de tratamento em `Unidade 4/decisoes_tratamento_modulo4.md`
 ### 5️⃣ Unidade 5 - Análise de KPIs e apresentação de resultados
-Apresentação com as cinco dimensões-chave do risco de fatalidade em rodovias federais (tipo de pista, causa do acidente, período do dia, condição climática e atropelamento de pedestres), com gráficos gerados a partir da base tratada e um painel-resumo comparando os piores cenários de cada KPI contra a taxa geral de letalidade.
+Apresentação com as cinco dimensões-chave do risco de fatalidade em rodovias federais (tipo de pista, causa do acidente, período do dia, condição climática e atropelamento de pedestres), com um painel-resumo comparando os piores cenários de cada KPI contra a taxa geral de letalidade. Atenção: o notebook de KPIs não é o que gera os gráficos dessa apresentação. Nele, o KPI 05 é a taxa de fatalidade por UF, e ele lê um arquivo `dados_prf.csv` que não está neste repositório.
 - 📑 Apresentação em `Unidade 5/apresentacao_kpis_prf_2025-v5.pdf`
 - 🐍 Notebook em `Unidade 5/PRF_2025_KPIs_Graficos_4.ipynb`
 - 📄 Relatório analítico em `Unidade 5/relatorio-analitico-acidentes-prf-2025-v6.pdf` (e `relatorio-prf-2025-v6.md`)
 - 📘 Documentação da etapa em `Unidade 5/README.md`
+- 🐍 Notebook do relatório em dupla em `Unidade 5/analise_acidentes_prf_2025 (2).ipynb` (lê `atividade2_completo.xlsx`, que também não está neste repositório)
 
 ### 6️⃣ Unidade 6 - Dashboard em Power BI
 
@@ -75,11 +76,13 @@ Inventário dos artefatos, auditoria das bases, revisão das regras, fechamento,
 - A base modelável (72.529 linhas, 18 explicativas e o alvo) não contém `mortos`, `feridos`, `feridos_leves`, `feridos_graves`, `total_vitimas`, `indice_gravidade`, `acidente_grave`, `classificacao_acidente`, `ilesos`, `ignorados` nem `pessoas`, para evitar vazamento de dados.
 - O alvo `acidente_fatal` vale 1 quando `mortos >= 1`: 5.210 fatais e 67.319 não fatais (7,18%), sem violações da regra.
 - `causa_acidente` foi mantida com cautela, pois é registrada após a apuração do acidente.
-- Os CSVs tratados usam `;` como separador e ponto decimal em `km`.
+- Os CSVs tratados usam `;` como separador e ponto decimal em `km`. Latitude e longitude continuam como texto com vírgula decimal na base analítica.
+- Falta confirmar que não há `id` repetido na base analítica: o notebook da Unidade 4 não testou isso e o `validar_entrega.py` também não testa.
 
 ## 🗂 Estrutura do repositório
 ```
 analise-acidentes-prf-2025/
+├── README.md
 ├── Unidade 1/        # compreensão do negócio
 ├── Unidade 2/        # exploração inicial em Excel
 ├── Unidade 3/        # consultas SQL e resultados exportados
@@ -108,29 +111,29 @@ Instale as dependências Python uma vez, na raiz do repositório: `pip install -
 1. Abra `Unidade 2/modulo_02_excel_prf_thyago_antonio.xlsx`.
 2. As tabelas dinâmicas e os gráficos já estão calculados sobre a aba `dados`. Se quiser recalcular, use Dados > Atualizar Tudo.
 ### 3️⃣ Unidade 3 - Consultas SQL
-1. Importe `dados_brutos/acidentes2025.csv` no SQLite (ou SQLiteOnline) como tabela `acidentes_prf_2025`.
+1. Importe `dados_brutos/acidentes2025.csv` no SQLite (ou SQLiteOnline) como tabela `acidentes_prf_2025`. O arquivo do repositório já está em UTF-8, com separador `;`.
 2. No SQLiteOnline, rode `Unidade 3/modulo3_prf.sql`. Se a ferramenta mantiver o nome completo da coluna de clima (SQLite padrão), rode `Unidade 3/modulo3_prf_sqlite.sql`.
-3. Os resultados batem com os arquivos já exportados em `Unidade 3/resultados/`.
+3. Os resultados batem com os arquivos já exportados em `Unidade 3/resultados/`. Com o script do SQLite padrão, só o cabeçalho da coluna de clima no resultado 13 sai com o nome completo.
 ### 4️⃣ Unidade 4 - Preparação de dados em Python
 1. Abra `Unidade 4/modulo4_preparacao_dados.ipynb` num ambiente com pandas, numpy e matplotlib.
 2. Rode todas as células em ordem.
 3. As bases geradas devem bater com as já exportadas em `Unidade 4/dados_tratados/`.
 ### 5️⃣ Unidade 5 - Análise de KPIs
-1. Abra `Unidade 5/PRF_2025_KPIs_Graficos_4.ipynb` num ambiente com pandas e matplotlib.
-2. Rode todas as células em ordem para gerar os gráficos dos 5 KPIs.
-3. Os resultados e as análises consolidadas estão em `Unidade 5/apresentacao_kpis_prf_2025-v5.pdf`.
+1. O notebook `Unidade 5/PRF_2025_KPIs_Graficos_4.ipynb` lê `dados_prf.csv` na mesma pasta, arquivo que não está neste repositório. Sem esse arquivo, ele não roda a partir do clone.
+2. Nesse notebook, o KPI 05 é a taxa de fatalidade por UF. O KPI 05 da apresentação, atropelamento de pedestre, não está nele.
+3. Os resultados consolidados da apresentação estão em `Unidade 5/apresentacao_kpis_prf_2025-v5.pdf`. O notebook do relatório em dupla também depende de arquivo fora do repositório, o `atividade2_completo.xlsx`.
 ### 6️⃣ Unidade 6 - Dashboard
-1. Abra `Unidade 6/dashboard/dadosPRF2025_dashboard_v8.pbix` no Power BI Desktop (Windows). É a versão final.
+1. Abra `Unidade 6/dashboard/dadosPRF2025_dashboard_v8.pbix` no Power BI Desktop (Windows). É a versão mais recente, ainda a validar.
 2. Se a atualização pedir o arquivo de origem, ajuste em Transformar dados > Configurações da fonte.
-3. Sem filtros, confira: 72.529 acidentes, 5.210 fatais, 7,18%.
+3. Sem filtros, confira: 72.529 acidentes, 5.210 fatais, 7,18%. Se um cartão mostrar 8,33%, ele está dividindo mortos por acidentes (mortos por 100 acidentes) e precisa ser renomeado: não é a taxa de acidentes fatais.
 ### 7️⃣ Unidade 7 - Árvore e regras
 1. Confirme que as dependências do `requirements.txt` estão instaladas.
-2. Entre em `Unidade 7/resultados/` e rode `python ../scripts/arvore_decisao.py`, depois `avaliacao_modelo.py`, `regras_arvore_ranking.py` e `eda_vs_regras.py` do mesmo modo. Os scripts já leem a base em `dados_brutos/` e gravam as saídas na pasta atual.
+2. Entre em `Unidade 7/resultados/` e rode `python ../scripts/arvore_decisao.py`, depois `avaliacao_modelo.py`, `regras_arvore_ranking.py` e `eda_vs_regras.py` do mesmo modo. Os scripts já leem a base em `dados_brutos/` e gravam as saídas na pasta atual, sobrescrevendo os resultados versionados e gerando arquivos extras que hoje não estão no repositório (por exemplo `importancia_variaveis.csv`, `regras_todas.csv`, `eda_taxas.csv` e `matriz_confusao.png`).
 ### 8️⃣ Unidade 8 - Comunicação dos resultados
 1. Leia os três PDFs em `Unidade 8/`, na ordem das atividades. Não há código para executar.
 ### 9️⃣ Unidade 9 - Entregas finais
 1. Consulte o inventário em `Unidade 9/atividade1_inventario_projeto.pdf`.
-2. Rode `python "Unidade 9/validar_entrega.py"` na raiz do repositório para conferir os valores de referência.
+2. Rode `python "Unidade 9/validar_entrega.py"` na raiz do repositório para conferir os valores de referência. O script confere a base bruta, os filtros do dashboard, linhas, fatais e `km` da base analítica e linhas, colunas proibidas e fatais da base modelável. Ele não confere `id` único nem o número de colunas das bases.
 3. Leia `Unidade 9/relatorio_gerencial.pdf`.
 4. Apresente `Unidade 9/apresentacao_final.pptx`, com o roteiro de `Unidade 9/atividade4_fechamento_apresentacao.md`.
 ## 📎 Mais detalhes

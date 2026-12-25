@@ -6,7 +6,7 @@ O presente relatório examina os registros de acidentes ocorridos em rodovias fe
 
 A análise parte de uma premissa metodológica elementar: números absolutos e taxas proporcionais descrevem fenômenos distintos e, portanto, não podem ser lidos de forma intercambiável. Uma unidade federativa pode liderar o volume nacional de ocorrências e, simultaneamente, apresentar um dos menores riscos de morte do país. Por essa razão, o trabalho percorre sucessivamente cinco dimensões do fenômeno: volume, severidade, risco populacional, natureza da colisão e distribuição temporal. Demonstra-se que cada uma dessas dimensões produz um ordenamento diferente dos estados e das rodovias.
 
-Todos os dados utilizados provêm do arquivo **atividade2_completo.xlsx**, e a integralidade dos cálculos apresentados é reproduzível por meio do notebook que acompanha este relatório.
+Todos os dados utilizados provêm do arquivo **atividade2_completo.xlsx**. Esse arquivo não está neste repositório, então o notebook que acompanha este relatório só reproduz os cálculos com a planilha em mãos. Sem ela, os números de acidentes, fatais e mortos conferem com os resultados exportados da Unidade 3 e com a base bruta do repositório. As populações do IBGE e as correlações dependem da planilha.
 
 > **Panorama geral do ano**
 >
@@ -18,7 +18,7 @@ A análise inicia-se pelos números absolutos de ocorrências em cada unidade fe
 
 Minas Gerais lidera o ranking nacional com 9.570 acidentes, o equivalente a mais de 13% de todas as ocorrências em rodovias federais do país. Santa Catarina ocupa a segunda posição, com 8.186 acidentes. O dado merece destaque, uma vez que o estado possui extensão territorial consideravelmente inferior à de Minas Gerais, São Paulo ou Bahia, mas registra volume próximo ao do primeiro colocado. Completam as primeiras posições o Paraná (7.630), o Rio de Janeiro (6.428) e o Rio Grande do Sul (4.899).
 
-O caso de São Paulo contraria frontalmente a expectativa. Detentor da maior população do país, com mais de 46 milhões de habitantes, o estado registrou apenas 4.683 acidentes em rodovias federais no período, número inferior à metade do observado em Minas Gerais e próximo à metade do volume catarinense. Proporcionalmente ao seu porte, as rodovias federais paulistas apresentam desempenho substancialmente superior à média nacional, hipótese retomada e qualificada nas seções 3 e 10.
+O caso de São Paulo contraria frontalmente a expectativa. Detentor da maior população do país, com mais de 46 milhões de habitantes, o estado registrou apenas 4.683 acidentes em rodovias federais no período, número inferior à metade do observado em Minas Gerais e equivalente a 57% do volume catarinense. Proporcionalmente ao seu porte, as rodovias federais paulistas apresentam desempenho substancialmente superior à média nacional, hipótese retomada e qualificada nas seções 3 e 10.
 
 | UF | População (IBGE 2025) | Acidentes Totais | % Nacional | Acidentes Fatais | Total Mortos | Letalidade |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Tais resultados são compatíveis com a hipótese de rodovias de pista simples s
 
 A comparação entre unidades federativas de portes demográficos distintos exige a padronização dos indicadores pela população. Estados populosos tendem a acumular mais ocorrências pela simples razão de possuírem maior contingente de motoristas e passageiros em circulação. O cálculo das taxas por grupo de 100 mil habitantes neutraliza esse efeito e constitui a medida mais adequada para estimar o risco a que se encontra exposto o morador de cada estado.
 
-Sob esse critério, o Tocantins figura como a unidade federativa de maior risco do país, com 6,4 mortes por 100 mil habitantes, seguido por Mato Grosso (6,2), Rondônia (5,8), Santa Catarina (5,3) e Mato Grosso do Sul (5,1). Paraná e Piauí aparecem imediatamente a seguir, ambos com 5,0. A proximidade entre esses valores recomenda a apresentação do bloco completo, e não o corte arbitrário no quinto colocado.
+Sob esse critério, o Tocantins figura como a unidade federativa de maior risco do país, com 6,4 mortes por 100 mil habitantes, seguido por Mato Grosso (6,2), Rondônia (5,8), Santa Catarina (5,3) e Mato Grosso do Sul (5,1). Paraná e Piauí aparecem imediatamente a seguir, ambos com 5,0, embora o Piauí não entre na tabela abaixo. A proximidade entre esses valores recomenda cautela com cortes arbitrários no quinto colocado.
 
 No extremo oposto encontra-se novamente São Paulo, com 0,5 morte por 100 mil habitantes. O risco de morte em rodovia federal no estado paulista é, portanto, cerca de treze vezes inferior ao registrado no Tocantins. O contraste evidencia o caráter profundamente desigual da segurança viária brasileira, condicionada de modo determinante à região em que se trafega.
 
@@ -96,7 +96,7 @@ A base de dados classifica cada ocorrência segundo a modalidade da colisão, di
 
 A colisão traseira é, isoladamente, a modalidade mais frequente: 14.360 registros, próximos a 20% do total nacional. Sua letalidade, entretanto, é de apenas 4,3%. A colisão frontal, em contrapartida, representa 6,5% das ocorrências, mas responde por 1.863 óbitos, ou 30,8% de todas as mortes do período. Sua letalidade de 29,5% corresponde a aproximadamente quatro vezes a média nacional. Cada colisão frontal fatal vitima, em média, 1,33 pessoa, contra 1,16 da média geral, resultado esperado, dado que essa modalidade atinge simultaneamente os ocupantes de dois veículos.
 
-O atropelamento de pedestre constitui a segunda modalidade crítica, com a maior letalidade registrada: 29,5%. A soma das duas modalidades produz o achado mais expressivo da análise: colisão frontal e atropelamento de pedestre correspondem a apenas 10,7% das ocorrências, mas concentram 46% de todas as mortes em rodovias federais. Praticamente metade das vidas perdidas encontra-se, portanto, em pouco mais de um décimo dos registros.
+O atropelamento de pedestre constitui a segunda modalidade crítica, com a maior letalidade registrada: 29,5%. A soma das duas modalidades produz o achado mais expressivo da análise: colisão frontal e atropelamento de pedestre correspondem a apenas 10,75% das ocorrências, mas concentram 46% de todas as mortes em rodovias federais. Praticamente metade das vidas perdidas encontra-se, portanto, em pouco mais de um décimo dos registros.
 
 | Tipo de acidente | Acidentes | % dos acidentes | Mortos | % das mortes | Letalidade |
 | --- | --- | --- | --- | --- | --- |
@@ -107,7 +107,7 @@ O atropelamento de pedestre constitui a segunda modalidade crítica, com a maior
 | **Atropelamento de pedestre** | **3.057** | **4,2%** | **919** | **15,2%** | **29,5%** |
 | Incêndio | 1.771 | 2,4% | 0 | 0,0% | 0,0% |
 
-*Tabela 4: Modalidades de maior volume e de maior letalidade. As duas linhas destacadas somam 10,7% dos acidentes e 46% das mortes. Fonte: PRF.*
+*Tabela 4: Modalidades de maior volume e de maior letalidade. As duas linhas destacadas somam 10,75% dos acidentes e 46% das mortes. Fonte: PRF.*
 
 A constatação altera substantivamente a formulação de políticas públicas de segurança viária. O combate genérico ao acidente mostra-se pouco eficiente. A atuação mais promissora é a dirigida a duas modalidades específicas: no caso da colisão frontal, isso implica duplicação de pista e instalação de barreira física central; no caso do atropelamento, implica passarelas, travessias iluminadas e moderação de velocidade em trechos de perímetro urbano. Registra-se, por fim, que os 1.771 incêndios em veículos não resultaram em nenhum óbito, o que é compatível com a hipótese de que a energia da colisão pesa mais na mortalidade do que o veículo em si.
 
@@ -115,7 +115,7 @@ A constatação altera substantivamente a formulação de políticas públicas d
 
 A base disponibiliza ainda a desagregação por rodovia, recorte de maior utilidade operacional para a alocação de recursos públicos. A razão é objetiva: a unidade federativa não constitui unidade de obra, ao passo que um trecho de rodovia sim. É viável licitar a duplicação de um segmento da BR-116, mas não é viável licitar segurança viária em Minas Gerais.
 
-A base contempla 115 rodovias federais, e a concentração observada é expressiva: as dez rodovias com maior número de óbitos respondem por 59,8% dos acidentes e 51,3% das mortes do país. Isoladamente, a BR-101 e a BR-116, principais eixos longitudinais do litoral e do interior, somam 24.035 acidentes, equivalentes a 33,1% do total nacional, e 1.468 óbitos.
+A base contempla 114 rodovias federais identificadas, além de 167 registros com `br = 0`, sem rodovia identificada e sem mortos. A concentração observada é expressiva: as dez rodovias com maior número de óbitos respondem por 59,8% dos acidentes e 51,3% das mortes do país. Isoladamente, a BR-101 e a BR-116, principais eixos longitudinais do litoral e do interior, somam 24.035 acidentes, equivalentes a 33,1% do total nacional, e 1.468 óbitos.
 
 O padrão identificado entre as unidades federativas reproduz-se no recorte por rodovia: as vias que mais matam em números absolutos não são as mais perigosas de trafegar. A BR-101 apresenta letalidade de 5,2%, inferior à média nacional. A BR-222, com volume aproximadamente vinte vezes menor, registra letalidade de 18,2%, a mais elevada do país entre rodovias de movimento relevante. A BR-316 configura caso análogo, com 1.236 acidentes e letalidade de 14,7%.
 
@@ -150,9 +150,9 @@ Simultaneamente, a correlação entre acidentes por 100 mil habitantes e mortos 
 
 A análise dos dados permite consolidar quatro conclusões principais.
 
-- **A frequência de acidentes não se converte diretamente em mortalidade.** Santa Catarina evidencia o argumento: rodovias saturadas, predominância de colisões de fluxo lento e letalidade de 4,6%. Maranhão e Pará apresentam frequência bruta muito inferior, porém probabilidade de óbito aproximadamente quatro vezes maior, compatível com a hipótese de deficiências de infraestrutura e de atendimento de emergência.
+- **A frequência de acidentes não se converte diretamente em mortalidade.** Santa Catarina evidencia o argumento: rodovias saturadas, predominância de colisões de fluxo lento e letalidade de 4,6%. Maranhão e Pará apresentam frequência bruta muito inferior, porém probabilidade de óbito aproximadamente quatro vezes maior que a catarinense, compatível com a hipótese de deficiências de infraestrutura e de atendimento de emergência.
 
-- **A modalidade da colisão é mais determinante que a unidade federativa.** Colisão frontal e atropelamento de pedestre representam 10,7% das ocorrências e 46% das mortes. Políticas que não atuem especificamente sobre essas duas modalidades tendem a alocar recursos em segmentos de baixo retorno em vidas preservadas.
+- **A modalidade da colisão é mais determinante que a unidade federativa.** Colisão frontal e atropelamento de pedestre representam 10,75% das ocorrências e 46% das mortes. Políticas que não atuem especificamente sobre essas duas modalidades tendem a alocar recursos em segmentos de baixo retorno em vidas preservadas.
 
 - **São Paulo constitui referência a ser estudada, com ressalva.** Ainda que abrigue o maior contingente populacional do país, o estado apresenta 0,5 morte por 100 mil habitantes e letalidade de 4,4%, o que sugere efeito positivo da duplicação com barreira central, do regime de concessões e da fiscalização eletrônica. Registre-se, contudo, que a menor letalidade nacional pertence ao Distrito Federal (4,3%) e que parte da vantagem paulista decorre de o tráfego pesado do estado concentrar-se em rodovias estaduais, não contempladas nesta base.
 
@@ -174,4 +174,4 @@ A própria base permite três desdobramentos capazes de ampliar as conclusões o
 
 > **Fonte e reprodutibilidade**
 >
-> Os dados provêm de **atividade2_completo.xlsx**, referente às ocorrências registradas pela Polícia Rodoviária Federal em rodovias federais no ano de 2025, cruzadas com a estimativa populacional do IBGE para o mesmo período. As tabelas e o gráfico apresentados são integralmente reproduzidos pelo notebook **analise_acidentes_prf_2025 (2).ipynb**.
+> Os dados provêm de **atividade2_completo.xlsx**, referente às ocorrências registradas pela Polícia Rodoviária Federal em rodovias federais no ano de 2025, cruzadas com a estimativa populacional do IBGE para o mesmo período. A planilha não está neste repositório. Com ela, as tabelas e o gráfico apresentados são reproduzidos pelo notebook **analise_acidentes_prf_2025 (2).ipynb**.

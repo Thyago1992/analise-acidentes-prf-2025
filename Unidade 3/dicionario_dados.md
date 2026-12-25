@@ -1,7 +1,10 @@
-# Dicionário de Dados — acidentes_prf_2025
+# Dicionário de Dados: acidentes_prf_2025
 
 Fonte: Dados Abertos da PRF - DATATRAN 2025
 Autor: Thyago Antonio Sampaio Valadares
+
+São 30 colunas no total. Na tabela, `latitude / longitude` e
+`regional / delegacia / uop` estão agrupadas em uma linha cada.
 
 | Coluna | Descrição |
 |---|---|
@@ -18,7 +21,7 @@ Autor: Thyago Antonio Sampaio Valadares
 | classificacao_acidente | Gravidade declarada (com vítimas fatais, feridos, etc.) |
 | fase_dia | Período do dia (pleno dia, plena noite, amanhecer, anoitecer) |
 | sentido_via | Sentido do tráfego no momento do acidente |
-| condicao_metereo | Condição meteorológica (nome truncado — ver observação abaixo) |
+| condicao_metereo | Condição meteorológica (nome como ficou na importação registrada: ver observação abaixo) |
 | tipo_pista | Tipo de pista (simples, dupla, múltipla) |
 | tracado_via | Traçado da via (reta, curva, cruzamento etc.) |
 | uso_solo | Se a via está em área urbana (Sim) ou rural (Não) |
@@ -41,17 +44,22 @@ Autor: Thyago Antonio Sampaio Valadares
 
 ## Observações
 
-- **Encoding**: o CSV original vem em ISO-8859-1 (Latin-1). Foi convertido
-  para UTF-8 antes de importar, pra evitar caracteres corrompidos (ex:
-  "Colis�o" ao invés de "Colisão").
-- **Nome de coluna truncado**: a ferramenta de importação do SQLiteOnline
-  corta nomes de coluna em 16 caracteres. Por isso, "condicao_metereologica"
-  (23 caracteres) virou "condicao_metereo" no banco.
+- **Encoding**: o CSV original da PRF vem em ISO-8859-1 (Latin-1). O arquivo
+  do repositório já foi convertido para UTF-8, pra evitar caracteres
+  corrompidos na importação.
+- **Nome da coluna de clima**: na importação registrada, "condicao_metereologica"
+  (22 caracteres) ficou "condicao_metereo" (16 caracteres) no banco, mas
+  "classificacao_acidente", também com 22 caracteres, manteve o nome completo.
+  Não é um corte geral em 16 caracteres. Confira o nome real depois de
+  importar: com o nome completo, use `modulo3_prf_sqlite.sql`.
 - **Tipos de coluna**: a maioria das colunas foi importada como TEXT. A
   coluna `mortos` foi importada como INTEGER de verdade, então as consultas
   não precisam de CAST nela.
-- **Critério de corte**: as consultas univariadas e bivariadas usam
+- **Critério de corte**: as consultas de letalidade por categoria usam
   `HAVING COUNT(*) >= 100` como volume mínimo, pra evitar comparar
-  categorias com poucos registros (que distorceriam o percentual).
-- **Coluna br**: não há valores nulos ou vazios nessa base, então as
-  consultas por BR não precisam de filtro `WHERE br IS NOT NULL`.
+  categorias com poucos registros (que distorceriam o percentual). O top 30
+  de rodovias, o top 30 de municípios, a evolução mensal e as views
+  consolidadas não usam esse corte.
+- **Coluna br**: não há valores nulos ou vazios, mas em 167 registros `br`
+  vale 0, sem rodovia identificada e sem mortos. Para contar rodovias ou
+  montar ranking por BR, exclua o zero: são 114 rodovias identificadas.
