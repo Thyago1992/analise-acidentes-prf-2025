@@ -1,7 +1,7 @@
 # Atividade Prática 4: Extrair e Ranquear Regras
 # Passos: extrair as regras das folhas, calcular as métricas, filtrar, ordenar e interpretar.
 #
-# Entradas: dados_prf.csv
+# Entradas: dados_brutos/acidentes2025.csv
 # Saídas:   regras_todas.csv (as 14 folhas) e regras_ranqueadas.csv (produto da atividade)
 
 from pathlib import Path

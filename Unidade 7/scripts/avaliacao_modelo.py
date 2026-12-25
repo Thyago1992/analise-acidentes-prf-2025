@@ -2,7 +2,7 @@
 # Refaz o preparo da Atividade 2 (mesma base, mesmo X, mesma divisão treino/teste e mesmas árvores)
 # e avalia o resultado no conjunto de TESTE, que a árvore nunca viu.
 #
-# Entradas: dados_prf.csv
+# Entradas: dados_brutos/acidentes2025.csv
 # Saídas:   matriz_confusao.png, relatorio_classificacao.csv, comparacao_versoes.csv
 
 from pathlib import Path

@@ -12,6 +12,7 @@
 - `relatorio_gerencial.pdf` / `.docx`: relatório gerencial.
 - `apresentacao_final.pptx`: apresentação executiva (10 slides).
 - `arvore_decisao.png`: figura da árvore de decisão.
+- `storytelling_projeto.pdf`: storytelling do projeto como um todo.
 
 ## Validação
 
@@ -21,8 +22,9 @@ Na raiz do repositório, depois de `pip install -r requirements.txt`:
 python "Unidade 9/validar_entrega.py"
 ```
 
-O script compara a base bruta e as bases tratadas com os valores de referência.
-Ele não confere `id` único nem o número de colunas das bases tratadas.
+O script compara a base bruta e as bases tratadas com os valores de referência,
+incluindo `id` único na base bruta e na analítica e o número de colunas das
+bases tratadas (44 na analítica e 19 na modelável).
 
 ## Pendências conhecidas
 
@@ -33,4 +35,3 @@ Ele não confere `id` único nem o número de colunas das bases tratadas.
   fatais, os 1.395 da colisão frontal, os 617 da colisão traseira e as 115 BRs,
   e exportar o PDF de novo. Os valores corretos são 5.210, 1.396, 619 e 114
   rodovias identificadas, além de 167 registros sem rodovia identificada.
-- Confirmar que não há `id` repetido na base analítica.

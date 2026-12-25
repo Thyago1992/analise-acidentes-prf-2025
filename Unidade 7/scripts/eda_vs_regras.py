@@ -2,7 +2,7 @@
 # Compara os achados da análise exploratória (uma variável por vez) com as regras da árvore
 # (combinações de variáveis) e separa associação, hipótese e causalidade.
 #
-# Entradas: dados_prf.csv e regras_arvore_ranking.py (Atividade 4), na mesma pasta
+# Entradas: dados_brutos/acidentes2025.csv e regras_arvore_ranking.py (Atividade 4), na mesma pasta
 # Saídas:   eda_taxas.csv, top5_regras.csv, quadro_eda_vs_arvore.csv
 
 import runpy

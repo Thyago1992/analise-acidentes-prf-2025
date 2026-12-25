@@ -2,7 +2,7 @@
 # Objetivo: treinar uma árvore de decisão rasa e legível que separe grupos de acidentes
 # com proporções diferentes de fatalidade (acidente_fatal = 1).
 #
-# Entradas: dados_prf.csv (PRF, acidentes em rodovias federais, 2025)
+# Entradas: dados_brutos/acidentes2025.csv (PRF, acidentes em rodovias federais, 2025)
 # Saídas:   metricas_iniciais.csv, metricas_iniciais.txt, arvore_decisao.png,
 #           regras_arvore.txt, importancia_variaveis.csv
 

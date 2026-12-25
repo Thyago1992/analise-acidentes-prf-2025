@@ -68,6 +68,7 @@ Inventário dos artefatos, auditoria das bases, revisão das regras, fechamento,
 - 📑 Relatório gerencial em `Unidade 9/relatorio_gerencial.pdf` (e `.docx`)
 - 🎤 Apresentação executiva em `Unidade 9/apresentacao_final.pptx`
 - 🌳 Figura da árvore em `Unidade 9/arvore_decisao.png`
+- 📖 Storytelling do projeto em `Unidade 9/storytelling_projeto.pdf`
 - 📘 Documentação da etapa em `Unidade 9/README.md`
 
 #### 🔎 Auditoria das bases (atividade 2)
@@ -77,7 +78,7 @@ Inventário dos artefatos, auditoria das bases, revisão das regras, fechamento,
 - O alvo `acidente_fatal` vale 1 quando `mortos >= 1`: 5.210 fatais e 67.319 não fatais (7,18%), sem violações da regra.
 - `causa_acidente` foi mantida com cautela, pois é registrada após a apuração do acidente.
 - Os CSVs tratados usam `;` como separador e ponto decimal em `km`. Latitude e longitude continuam como texto com vírgula decimal na base analítica.
-- Falta confirmar que não há `id` repetido na base analítica: o notebook da Unidade 4 não testou isso e o `validar_entrega.py` também não testa.
+- O `id` é único na base bruta e na analítica, conferido pelo `validar_entrega.py`.
 
 ## 🗂 Estrutura do repositório
 ```
@@ -133,7 +134,7 @@ Instale as dependências Python uma vez, na raiz do repositório: `pip install -
 1. Leia os três PDFs em `Unidade 8/`, na ordem das atividades. Não há código para executar.
 ### 9️⃣ Unidade 9 - Entregas finais
 1. Consulte o inventário em `Unidade 9/atividade1_inventario_projeto.pdf`.
-2. Rode `python "Unidade 9/validar_entrega.py"` na raiz do repositório para conferir os valores de referência. O script confere a base bruta, os filtros do dashboard, linhas, fatais e `km` da base analítica e linhas, colunas proibidas e fatais da base modelável. Ele não confere `id` único nem o número de colunas das bases.
+2. Rode `python "Unidade 9/validar_entrega.py"` na raiz do repositório para conferir os valores de referência. O script confere a base bruta, os filtros do dashboard, linhas, fatais e `km` da base analítica e linhas, colunas proibidas e fatais da base modelável. Ele também confere `id` único na base bruta e na analítica e o número de colunas das bases tratadas.
 3. Leia `Unidade 9/relatorio_gerencial.pdf`.
 4. Apresente `Unidade 9/apresentacao_final.pptx`, com o roteiro de `Unidade 9/atividade4_fechamento_apresentacao.md`.
 ## 📎 Mais detalhes
