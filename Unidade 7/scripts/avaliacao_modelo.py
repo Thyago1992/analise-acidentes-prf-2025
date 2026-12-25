@@ -16,13 +16,13 @@ from sklearn.tree import DecisionTreeClassifier
 from sklearn.metrics import (accuracy_score, precision_score, recall_score, f1_score,
                              classification_report, confusion_matrix, ConfusionMatrixDisplay)
 
-CAMINHO = Path("dados_prf.csv")
+CAMINHO = Path(__file__).resolve().parents[2] / "dados_brutos" / "acidentes2025.csv"
 SEED = 42
 
 # ---------------------------------------------------------------
 # Preparo (igual à Atividade 2; explicado em detalhe lá)
 # ---------------------------------------------------------------
-df = pd.read_csv(CAMINHO, sep=";", encoding="latin-1", decimal=",", low_memory=False).drop_duplicates()
+df = pd.read_csv(CAMINHO, sep=";", encoding="utf-8-sig", decimal=",", low_memory=False).drop_duplicates()
 for c in df.select_dtypes(exclude=["number", "datetime"]).columns:
     df[c] = df[c].astype("string").str.strip().str.upper().replace({"": pd.NA}).fillna("IGNORADO")
 df["mes"] = pd.to_datetime(df["data_inversa"], errors="coerce").dt.month

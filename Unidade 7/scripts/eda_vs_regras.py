@@ -9,7 +9,7 @@ import runpy
 import pandas as pd
 
 # Reaproveita a Atividade 4: base limpa (df), taxa global e o ranking de regras
-ap4 = runpy.run_path("regras_arvore_ranking.py")
+ap4 = runpy.run_path(__file__.replace("eda_vs_regras.py", "regras_arvore_ranking.py"))
 df, taxa_global, ranking = ap4["df"], ap4["taxa_global"], ap4["ranking"]
 
 # ---------------------------------------------------------------

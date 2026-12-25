@@ -46,7 +46,7 @@ Os fatores comportamentais (condutas graves como contramão) e de vulnerabilidad
 ## Entrega 2: Relatórios Analíticos (individual e em dupla)
 
 Fonte de dados: PRF 2025 e IBGE 2025 (`relatorio-analitico-acidentes-prf-2025-v6.pdf`) e `atividade2_completo.xlsx` (`relatorio-prf-2025-v6.md`)
-Indicador base: 5.209 acidentes fatais, 6.043 óbitos, letalidade nacional de 7,18%, média de 1,16 morto por acidente fatal
+Indicador base: 5.210 acidentes fatais, 6.043 óbitos, letalidade nacional de 7,18%, média de 1,16 morto por acidente fatal
 
 Os dois relatórios seguem a mesma base de dados e chegam às mesmas conclusões centrais, com o relatório em dupla ampliando a análise (correlação de Pearson, casos particulares por UF, concentração por rodovia).
 
@@ -62,4 +62,4 @@ Os dois relatórios seguem a mesma base de dados e chegam às mesmas conclusões
 
 - **Fonte de dados:** Dados Abertos de Acidentes da PRF, complementados por estimativas populacionais do IBGE (nos relatórios analíticos)
 - **Volume:** 72.529 ocorrências de trânsito válidas em rodovias federais no ano de 2025
-- **Indicador base:** Acidentes com pelo menos 1 óbito confirmado (a apresentação de KPIs registra 5.210 acidentes fatais; os relatórios analíticos registram 5.209, uma pequena diferença de base entre as duas entregas)
+- **Indicador base:** acidentes com pelo menos 1 óbito (5.210). O PDF do relatório analítico v6 ainda registra 5.209; o valor correto é 5.210.

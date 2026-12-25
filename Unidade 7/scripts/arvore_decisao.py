@@ -17,14 +17,14 @@ from sklearn.preprocessing import OneHotEncoder
 from sklearn.tree import DecisionTreeClassifier, plot_tree, export_text
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
 
-CAMINHO = Path("dados_prf.csv")   # ajuste se o arquivo estiver em outra pasta
+CAMINHO = Path(__file__).resolve().parents[2] / "dados_brutos" / "acidentes2025.csv"   # ajuste se o arquivo estiver em outra pasta
 SEED = 42                         # mesma semente em tudo: resultados reprodutíveis
 
 # ---------------------------------------------------------------
 # 0. Carregar a base, limpar e criar a variável-alvo
 # ---------------------------------------------------------------
 # decimal="," já converte números como "546,2"; latin-1 preserva os acentos
-df = pd.read_csv(CAMINHO, sep=";", encoding="latin-1", decimal=",", low_memory=False)
+df = pd.read_csv(CAMINHO, sep=";", encoding="utf-8-sig", decimal=",", low_memory=False)
 df = df.drop_duplicates()
 
 # Textos em MAIÚSCULAS e sem espaços, para "Chuva" e "CHUVA" não virarem categorias diferentes.

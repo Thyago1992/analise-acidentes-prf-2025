@@ -14,14 +14,14 @@ from sklearn.tree import DecisionTreeClassifier
 # ---------------------------------------------------------------
 # Preparo e treino da árvore (iguais às Atividades 2 e 3)
 # ---------------------------------------------------------------
-CAMINHO = Path("dados_prf.csv")
+CAMINHO = Path(__file__).resolve().parents[2] / "dados_brutos" / "acidentes2025.csv"
 COBERTURA_MINIMA = 0.01   # definida ANTES de ver os resultados: 1% da base (~725 acidentes)
 SEED = 42
 
 # ---------------------------------------------------------------
 # Preparo (igual à Atividade 2; explicado em detalhe lá)
 # ---------------------------------------------------------------
-df = pd.read_csv(CAMINHO, sep=";", encoding="latin-1", decimal=",", low_memory=False).drop_duplicates()
+df = pd.read_csv(CAMINHO, sep=";", encoding="utf-8-sig", decimal=",", low_memory=False).drop_duplicates()
 for c in df.select_dtypes(exclude=["number", "datetime"]).columns:
     df[c] = df[c].astype("string").str.strip().str.upper().replace({"": pd.NA}).fillna("IGNORADO")
 df["mes"] = pd.to_datetime(df["data_inversa"], errors="coerce").dt.month

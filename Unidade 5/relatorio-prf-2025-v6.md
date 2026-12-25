@@ -10,7 +10,7 @@ Todos os dados utilizados provêm do arquivo **atividade2_completo.xlsx**, e a i
 
 > **Panorama geral do ano**
 >
-> Em 2025 foram registrados **72.529 acidentes** em rodovias federais. Destes, **5.209 resultaram em ao menos uma morte**, totalizando **6.043 óbitos**. A letalidade nacional situa-se em **7,18%**, com média de **1,16 morto por acidente fatal**. Esses quatro indicadores constituem a referência contra a qual todos os recortes subsequentes são comparados.
+> Em 2025 foram registrados **72.529 acidentes** em rodovias federais. Destes, **5.210 resultaram em ao menos uma morte**, totalizando **6.043 óbitos**. A letalidade nacional situa-se em **7,18%**, com média de **1,16 morto por acidente fatal**. Esses quatro indicadores constituem a referência contra a qual todos os recortes subsequentes são comparados.
 
 ## 1. A distribuição do volume de acidentes por unidade federativa
 
@@ -50,7 +50,7 @@ Tais resultados são compatíveis com a hipótese de rodovias de pista simples s
 | RR | 142 | 23 | 28 | 16,2% | 1,22 |
 | AM | 138 | 19 | 26 | 13,8% | 1,37 |
 | AL | 629 | 86 | 96 | 13,7% | 1,12 |
-| **Brasil** | **72.529** | **5.209** | **6.043** | **7,18%** | **1,16** |
+| **Brasil** | **72.529** | **5.210** | **6.043** | **7,18%** | **1,16** |
 
 *Tabela 2: Os cinco estados com as maiores taxas de letalidade em rodovias federais, comparados à média nacional. Fonte: PRF.*
 
