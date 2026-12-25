@@ -19,8 +19,8 @@
 | Regras com Lift e Cobertura | Conferido | `atividade3_revisao_regras.pdf`: 4 regras com interpretação e cautela |
 | Relatório exploratório e bivariado | Falta conferir | `Unidade 5/`: todo percentual com denominador |
 | Dashboard Power BI | Falta conferir | Abrir o `.pbix` v8 e comparar com a seção 2 |
-| Relatório gerencial | Corrigir | 5 páginas, com limitações. Ainda usa a versão antiga da regra 3 (seção 3) |
-| Apresentação executiva | Corrigir no repositório | A ordem está adequada. Substituir pelo arquivo com o slide 8 corrigido |
+| Relatório gerencial | Conferido | 5 páginas, com limitações, e regras iguais às da Atividade 3 |
+| Apresentação executiva | Conferido | Ordem adequada e slide 8 igual à Atividade 3 |
 | README do projeto | Falta conferir | Pedir a um colega que reproduza a taxa de 7,18% em 10 minutos |
 
 ## 2. Valores de referência do dashboard
@@ -74,8 +74,6 @@ Conjunto: 5.377 acidentes (7,4%) e 1.910 fatais (36,7%). Os números da folha 23
 
 ## 6. Pendências e submissão
 
-- [ ] Substituir `apresentacao_final.pptx` pelo arquivo corrigido.
-- [ ] No relatório, atualizar a regra 3 e os totais e gerar o PDF de novo.
 - [ ] Rodar `python "Unidade 9/validar_entrega.py"` em uma cópia limpa.
 - [ ] Executar o notebook e o SQL do início ao fim.
 - [ ] Conferir o dashboard no Power BI Desktop.
