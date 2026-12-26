@@ -23,7 +23,7 @@ Os resultados mostram associação, não causa.
 
 ![Painel em Power BI: fatores da gravidade](Unidade%206/capturas/painel_fatores_gravidade.png)
 
-📑 [Relatório gerencial](Unidade%209/relatorio_gerencial.pdf) · 🎤 [Apresentação executiva](Unidade%209/apresentacao_final.pptx) · 📖 [Storytelling do projeto](Unidade%209/storytelling_projeto.pdf)
+📑 [Relatório gerencial](Unidade%209/relatorio_gerencial.pdf) · 🎤 [Apresentação executiva](Unidade%209/apresentacao_final.pptx) · 📖 [Storytelling do projeto](Unidade%209/storytelling_projeto.md)
 
 ## 📂 Etapas do projeto
 

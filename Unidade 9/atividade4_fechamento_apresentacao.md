@@ -16,7 +16,7 @@
 | Base analítica completa | Conferido | `validar_entrega.py`: 72.529 linhas, 44 colunas e `id` único, 0 falhas |
 | Base modelável sem leakage | Conferido | `validar_entrega.py`: 19 colunas e nenhuma coluna proibida |
 | Árvore de decisão | Conferido no relatório | Anexo com a árvore e parâmetros informados. A figura fica pequena na página; conferir `arvore_decisao.png` |
-| Regras com Lift e Cobertura | Conferido | `atividade3_revisao_regras.pdf`: 4 regras com interpretação e cautela |
+| Regras com Lift e Cobertura | Conferido | `atividade3_revisao_regras.md`: 4 regras com interpretação e cautela |
 | Relatório exploratório e bivariado | Falta conferir | `Unidade 5/`: todo percentual com denominador. O PDF v6 ainda traz 5.209 fatais, 1.395 na frontal, 617 na traseira e 115 BRs |
 | Dashboard Power BI | Falta conferir | Abrir o `.pbix` v8, comparar com a seção 2 e renomear o cartão de 8,33% |
 | Relatório gerencial | Conferido | 5 páginas, com limitações, e regras iguais às da Atividade 3 |

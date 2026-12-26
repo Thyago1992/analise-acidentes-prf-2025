@@ -67,5 +67,5 @@ divergencias = [(c, cat, r["taxa"], r["lift"]) for c in ["uf", "br_formatada", "
 print("\nSó na EDA:\n", pd.DataFrame(divergencias, columns=["variável", "categoria", "taxa", "lift"]).round(3))
 
 # ---------------------------------------------------------------
-# 5. Quadro comparativo e síntese: ver "eda_vs_regras.pdf"
+# 5. Quadro comparativo e síntese: ver "eda_vs_regras.md"
 # ---------------------------------------------------------------

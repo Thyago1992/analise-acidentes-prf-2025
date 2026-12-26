@@ -1,0 +1,33 @@
+# Atividade Prática 4: Extrair e Ranquear Regras
+Cada folha da árvore v3 (4 níveis, 14 folhas) é uma regra SE-ENTÃO: o caminho da raiz até a folha. As métricas usam a base inteira (72.529 acidentes; 5.210 fatais; taxa global de 7,18%). **Cobertura** = registros da regra ÷ 72.529. **Confiança** = fatais ÷ registros da regra. **Lift** = confiança ÷ 7,18% (Lift 6,4 = proporção de fatais 6,4 vezes a média). **Lift no teste** = o mesmo cálculo só nos 21.759 acidentes do teste; valores próximos indicam regra estável. 
+
+**Filtro** (definido antes de ver os resultados): cobertura de pelo menos 1% da base (≈ 725 acidentes), porque regras pequenas podem ter Lift extremo por acaso, e Lift acima de 1. Das 14 folhas, 8 têm cobertura ≥ 1% e 5 passam também no Lift. As folhas 25 e 26 (colisão frontal rural com contramão) têm Lift acima de 6, mas cobrem 0,8% e 0,7%; somadas no nó pai formam a regra 1, que passa no filtro. **Ordem:** do maior para o menor Lift. 
+
+|**#**|**Regra (linguagem analítica)**|**Reg.**|**Fatais**|**Cobert.**|**Confian.**|**Lift**<br>**(teste)**|**Interpretação**|**Cautelas**|
+|---|---|---|---|---|---|---|---|---|
+|1|Colisão frontal em trecho rural, com<br>causa registrada "transitar na<br>contramão".<br>Folha 25+26: tipo_acidente = COLISÃO<br>FRONTAL E uso_solo = NÃO E causa_acidente<br>= TRANSITAR NA CONTRAMÃO|1.117|520|1,5%|46,6%|**6,48**<br>(6,43)|Quase metade termina em morte<br>(46,6%): o grupo mais letal da<br>árvore.|Nó intermediário (folhas 25 + 26), não uma folha.<br>A causa é registrada após a apuração e quase<br>repete o tipo de acidente: descreve o evento,<br>não prova o motivo.|
+|2|Atropelamento de pedestre em trecho<br>rural, fora do pleno dia (amanhecer,<br>anoitecer ou noite).<br>Folha 11: tipo_acidente = ATROPELAMENTO<br>DE PEDESTRE E uso_solo = NÃO E fase_dia ≠<br>PLENO DIA|885|409|1,2%|46,2%|**6,43**<br>(6,40)|46,2% terminam em morte, 6,4<br>vezes a média. Praticamente<br>empatado com a regra A.|"Fora do pleno dia" junta amanhecer, anoitecer e<br>noite. Iluminação e velocidade são hipóteses:<br>não estão na base. Associação, não causa.|
+|3|Colisão frontal em trecho rural, sem<br>contramão registrada, fora das 18h-20h.<br>Folha 22: tipo_acidente = COLISÃO FRONTAL E<br>uso_solo = NÃO E causa_acidente ≠<br>TRANSITAR NA CONTRAMÃO E faixa_horaria ≠<br>18H-20H|1.722|536|2,4%|31,1%|**4,33**<br>(4,13)|3 em cada 10 terminam em morte.<br>É a regra de maior volume entre as<br>de Lift alto (2,4% da base).|A exclusão das 18h-20h tem pouco valor<br>gerencial: a irmã (folha 23, só 18h-20h) também<br>tem Lift alto (3,3). Na prática, o recado é colisão<br>frontal rural.|
+|4|Atropelamento de pedestre em trecho<br>urbano, fora do pleno dia.<br>Folha 12: tipo_acidente = ATROPELAMENTO<br>DE PEDESTRE E uso_solo = SIM E fase_dia ≠<br>PLENO DIA|1.133|321|1,6%|28,3%|**3,94**<br>(4,03)|28,3% de fatais: bem acima da<br>média, mas abaixo do mesmo caso<br>em trecho rural (46,2%).|A diferença rural x urbano pode refletir<br>velocidade ou distância do socorro: hipóteses.<br>"Urbano" inclui trechos de rodovia federal dentro<br>de cidades.|
+|5|Colisão frontal em trecho urbano, sem<br>contramão registrada.<br>Folha 18: tipo_acidente = COLISÃO FRONTAL E<br>uso_solo = SIM E causa_acidente ≠<br>TRANSITAR NA CONTRAMÃO|871|110|1,2%|12,6%|**1,76**<br>(1,54)|12,6% de fatais: risco moderado<br>(Lift 1,8), bem menor que o da<br>colisão frontal rural.|Lift do teste (1,54) mais baixo que o da base<br>(1,76): regra menos estável. Prioridade inferior.|
+|6|Trecho rural, pista simples, demais tipos<br>de acidente (exceto colisão frontal e<br>atropelamento).<br>Folha 8: uso_solo = NÃO E tipo_pista =<br>SIMPLES E tipo_acidente ≠ COLISÃO FRONTAL<br>/ ATROPELAMENTO DE PEDESTRE|20.092|1.457|27,7%|7,3%|**1,01**<br>(1,02)|Cobre 27,7% de todos os<br>acidentes, mas a taxa de fatais<br>(7,3%) é a média: Lift 1,01.|Frequência não é risco: muito volume, risco<br>comum. É também a folha que gera a maior<br>parte dos falsos positivos da Atividade 3.|
+
+**Leitura geral:** as regras mais fortes combinam tipo de acidente (colisão frontal ou atropelamento de pedestre) com trecho rural e, nos atropelamentos, com o período fora do pleno dia. A regra 6 mostra o contraponto: o grupo com mais acidentes (27,7% da base) tem risco igual à média. Os Lifts no teste ficam próximos dos da base, então os padrões são estáveis. Tudo isso é associação nos dados de 2025: a tabela mostra onde os fatais se concentram, não por que acontecem. 
+
+## Anexo: as 14 folhas e o resultado do filtro
+|**Folha**|**Regra**|**Reg.**|**Cobert.**|**Confian.**|**Lift**|**Lift**<br>**teste**|**Filtro**|
+|---|---|---|---|---|---|---|---|
+|26|tipo_acidente = COLISÃO FRONTAL E uso_solo = NÃO E causa_acidente = TRANSITAR NA<br>CONTRAMÃO E fase_dia = PLENA NOITE|535|0,7%|48,6%|6,77|6,54|cobertura < 1% (entra na<br>regra 1)|
+|11|tipo_acidente = ATROPELAMENTO DE PEDESTRE E uso_solo = NÃO E fase_dia ≠ PLENO DIA|885|1,2%|46,2%|6,43|6,40|passa|
+|25|tipo_acidente = COLISÃO FRONTAL E uso_solo = NÃO E causa_acidente = TRANSITAR NA<br>CONTRAMÃO E fase_dia ≠ PLENA NOITE|582|0,8%|44,7%|6,22|6,32|cobertura < 1% (entra na<br>regra 1)|
+|22|tipo_acidente = COLISÃO FRONTAL E uso_solo = NÃO E causa_acidente ≠ TRANSITAR NA<br>CONTRAMÃO E faixa_horaria ≠ 18H-20H|1.722|2,4%|31,1%|4,33|4,13|passa|
+|12|tipo_acidente = ATROPELAMENTO DE PEDESTRE E uso_solo = SIM E fase_dia ≠ PLENO DIA|1.133|1,6%|28,3%|3,94|4,03|passa|
+|23|tipo_acidente = COLISÃO FRONTAL E uso_solo = NÃO E faixa_horaria = 18H-20H E<br>causa_acidente ≠ TRANSITAR NA CONTRAMÃO|520|0,7%|23,8%|3,32|3,13|cobertura < 1%|
+|19|tipo_acidente = COLISÃO FRONTAL E uso_solo = SIM E causa_acidente = TRANSITAR NA<br>CONTRAMÃO|509|0,7%|20,8%|2,90|3,31|cobertura < 1%|
+|15|tipo_acidente = ATROPELAMENTO DE PEDESTRE E fase_dia = PLENO DIA E tipo_pista =<br>DUPLA|510|0,7%|17,5%|2,43|2,58|cobertura < 1%|
+|14|tipo_acidente = ATROPELAMENTO DE PEDESTRE E fase_dia = PLENO DIA E tipo_pista ≠<br>DUPLA|529|0,7%|15,7%|2,18|2,26|cobertura < 1%|
+|18|tipo_acidente = COLISÃO FRONTAL E uso_solo = SIM E causa_acidente ≠ TRANSITAR NA<br>CONTRAMÃO|871|1,2%|12,6%|1,76|1,54|passa|
+|8|uso_solo = NÃO E tipo_pista = SIMPLES E tipo_acidente ≠ COLISÃO FRONTAL /<br>ATROPELAMENTO DE PEDESTRE|20.092|27,7%|7,3%|1,01|1,02|passa|
+|5|uso_solo = SIM E fase_dia = PLENA NOITE E tipo_acidente ≠ COLISÃO FRONTAL /<br>ATROPELAMENTO DE PEDESTRE|8.704|12,0%|4,0%|0,56|0,51|Lift ≤ 1|
+|7|uso_solo = NÃO E tipo_acidente ≠ COLISÃO FRONTAL / ATROPELAMENTO DE PEDESTRE E<br>tipo_pista ≠ SIMPLES|16.757|23,1%|3,8%|0,53|0,57|Lift ≤ 1|
+|4|uso_solo = SIM E tipo_acidente ≠ COLISÃO FRONTAL / ATROPELAMENTO DE PEDESTRE E<br>fase_dia ≠ PLENA NOITE|19.180|26,4%|2,4%|0,34|0,34|Lift ≤ 1|

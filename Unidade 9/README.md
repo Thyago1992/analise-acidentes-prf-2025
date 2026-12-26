@@ -2,9 +2,9 @@
 
 | Atividade | Arquivo |
 |---|---|
-| 1. Inventário e status | `atividade1_inventario_projeto.pdf` |
-| 2. Auditoria das bases | `atividade2_auditoria_bases.pdf` |
-| 3. Revisão das regras | `atividade3_revisao_regras.pdf` |
+| 1. Inventário e status | [`atividade1_inventario_projeto.md`](atividade1_inventario_projeto.md) |
+| 2. Auditoria das bases | [`atividade2_auditoria_bases.md`](atividade2_auditoria_bases.md) |
+| 3. Revisão das regras | [`atividade3_revisao_regras.md`](atividade3_revisao_regras.md) |
 | 4. Fechamento e apresentação | `atividade4_fechamento_apresentacao.md` |
 
 ## Entregas finais
@@ -12,7 +12,7 @@
 - `relatorio_gerencial.pdf` / `.docx`: relatório gerencial.
 - `apresentacao_final.pptx`: apresentação executiva (10 slides).
 - `arvore_decisao.png`: figura da árvore de decisão.
-- `storytelling_projeto.pdf`: storytelling do projeto como um todo.
+- [`storytelling_projeto.md`](storytelling_projeto.md): storytelling do projeto como um todo.
 
 ## Validação
 

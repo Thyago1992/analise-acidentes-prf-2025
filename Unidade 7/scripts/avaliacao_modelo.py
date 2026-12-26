@@ -120,5 +120,5 @@ print(f"F1 (fatal) da v3 - treino: {f1_score(y_treino, arvore.predict(Xtr)):.3f}
       f"teste: {f1_score(y_teste, previsoes):.3f}")
 
 # ---------------------------------------------------------------
-# 5. Interpretação: ver o PDF "avaliacao_modelo.pdf"
+# 5. Interpretação: ver "avaliacao_modelo.md"
 # ---------------------------------------------------------------
