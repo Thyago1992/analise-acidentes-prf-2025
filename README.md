@@ -70,11 +70,9 @@ python ../scripts/eda_vs_regras.py
 
 **Dashboard:** abra `Unidade 6/dashboard/dadosPRF2025_dashboard_v8.pbix` no Power BI Desktop. Se a atualização pedir o arquivo de origem, ajuste em Transformar dados > Configurações da fonte.
 
-## ⚠️ Limitações e pendências
+## ⚠️ Limitações
 
 - A base não informa fluxo de veículos, velocidade nem iluminação, e cobre apenas 2025.
-- No dashboard, o cartão de 8,33 mostra mortos a cada 100 acidentes, e não a taxa de acidentes fatais (7,18%). O nome ainda precisa ser corrigido.
-- O PDF do relatório analítico da Unidade 5 ainda traz alguns números antigos (5.209 fatais; o correto é 5.210).
 - Os notebooks da Unidade 5 dependem de arquivos que não estão no repositório (`dados_prf.csv` e `atividade2_completo.xlsx`).
 
 ## 👤 Autor
