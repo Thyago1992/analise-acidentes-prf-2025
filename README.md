@@ -21,7 +21,7 @@ Quais fatores estão associados a acidentes com mortes nas rodovias federais? Pr
 
 Os resultados mostram associação, não causa.
 
-![Painel em Power BI: fatores da gravidade](Unidade%206/capturas/destaque_fatores_gravidade.png)
+![Painel em Power BI: fatores da gravidade](Unidade%206/capturas/painel_fatores_gravidade.png)
 
 📑 [Relatório gerencial](Unidade%209/relatorio_gerencial.pdf) · 🎤 [Apresentação executiva](Unidade%209/apresentacao_final.pptx) · 📖 [Storytelling do projeto](Unidade%209/storytelling_projeto.pdf)
 
